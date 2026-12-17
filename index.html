@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Durdurak · Günün gizemli durağı</title>
+<meta name="description" content="Her gün bir İstanbul raylı sistem ya da Metrobüs durağı. Kartında 6 biniş var; gizemli durağa en az aktarmayla ulaş.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:title" content="Durdurak">
+<meta property="og:description" content="Bakalım bugünkü yolculuğun nereye? Günün gizemli İstanbul durağını 6 binişte bul.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame">
+  <div class="board">
+    <header class="top">
+      <div class="brand">
+        <h1>Durdurak</h1>
+        <div class="no" id="no">NO.001</div>
+      </div>
+      <div class="icons">
+        <button class="ib" id="bHelp" aria-label="Nasıl oynanır"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button>
+        <button class="ib" id="bStats" aria-label="İstatistikler"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 20V12M12 20V5M18 20v-9"/></svg></button>
+      </div>
+    </header>
+
+    <main id="game">
+      <div id="top"></div>
+      <div id="alert" aria-live="assertive"></div>
+      <form class="ask" id="ask" autocomplete="off" novalidate>
+        <label for="q" class="cap lbl" id="qlabel">Gelecek istasyon</label>
+        <div class="askrow">
+          <input id="q" type="text" placeholder="İstasyon adı yaz" spellcheck="false" autocapitalize="off" autocorrect="off"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+          <button class="go" type="submit" aria-label="Tahmin et"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <ul class="sugg" id="sugg" role="listbox" aria-label="Öneriler" hidden></ul>
+      </form>
+      <div id="body"></div>
+    </main>
+
+    <main id="result" hidden></main>
+
+    <footer class="legend">
+      <div class="keys">
+        <span><i style="background:#2F7D57"></i>AYNI</span>
+        <span><i style="background:#E9A93A"></i>YAKIN</span>
+        <span><i style="background:#A33A2F"></i>UZAK</span>
+      </div>
+      <button class="link" id="bHelp2">NASIL OYNANIR</button>
+    </footer>
+  </div>
+</div>
+
+<div id="overlay"></div>
+<noscript><p style="padding:20px">Durdurak için JavaScript gerekiyor.</p></noscript>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

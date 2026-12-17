@@ -1,0 +1,6379 @@
+{
+ "lines": {
+  "M1A": {
+   "label": "M1A",
+   "color": "#E32213",
+   "kind": "metro",
+   "opens": null
+  },
+  "M1B": {
+   "label": "M1B",
+   "color": "#E32213",
+   "kind": "metro",
+   "opens": null
+  },
+  "M2": {
+   "label": "M2",
+   "color": "#009A4C",
+   "kind": "metro",
+   "opens": null
+  },
+  "M3": {
+   "label": "M3",
+   "color": "#00A3E0",
+   "kind": "metro",
+   "opens": null
+  },
+  "M4": {
+   "label": "M4",
+   "color": "#E5007D",
+   "kind": "metro",
+   "opens": null
+  },
+  "M5": {
+   "label": "M5",
+   "color": "#6A2C91",
+   "kind": "metro",
+   "opens": null
+  },
+  "M6": {
+   "label": "M6",
+   "color": "#C8A675",
+   "kind": "metro",
+   "opens": null
+  },
+  "M7": {
+   "label": "M7",
+   "color": "#F28FBC",
+   "kind": "metro",
+   "opens": null
+  },
+  "M8": {
+   "label": "M8",
+   "color": "#4F7EC1",
+   "kind": "metro",
+   "opens": null
+  },
+  "M9": {
+   "label": "M9",
+   "color": "#F2C200",
+   "kind": "metro",
+   "opens": null
+  },
+  "M11": {
+   "label": "M11",
+   "color": "#A05EB5",
+   "kind": "metro",
+   "opens": null
+  },
+  "M12": {
+   "label": "M12",
+   "color": "#7DBE3C",
+   "kind": "metro",
+   "opens": "2026-12-19"
+  },
+  "T1": {
+   "label": "T1",
+   "color": "#0055A4",
+   "kind": "tramvay",
+   "opens": null
+  },
+  "T4": {
+   "label": "T4",
+   "color": "#F58220",
+   "kind": "tramvay",
+   "opens": null
+  },
+  "T5": {
+   "label": "T5",
+   "color": "#7C6FB3",
+   "kind": "tramvay",
+   "opens": null
+  },
+  "F1": {
+   "label": "F1",
+   "color": "#8C7B5E",
+   "kind": "füniküler",
+   "opens": null
+  },
+  "F2": {
+   "label": "F2",
+   "color": "#8C7B5E",
+   "kind": "füniküler",
+   "opens": null
+  },
+  "F4": {
+   "label": "F4",
+   "color": "#8C7B5E",
+   "kind": "füniküler",
+   "opens": null
+  },
+  "Marmaray": {
+   "label": "MAR",
+   "color": "#1A7FB5",
+   "kind": "marmaray",
+   "opens": null
+  },
+  "Metrobüs": {
+   "label": "MB",
+   "color": "#A6093D",
+   "kind": "metrobüs",
+   "opens": null
+  },
+  "T6": {
+   "label": "T6",
+   "color": "#E77C7C",
+   "kind": "tramvay",
+   "opens": null
+  },
+  "T2": {
+   "label": "T2",
+   "color": "#90ABA0",
+   "kind": "tramvay",
+   "opens": null
+  },
+  "F3": {
+   "label": "F3",
+   "color": "#8C7B5E",
+   "kind": "füniküler",
+   "opens": null
+  },
+  "TF1": {
+   "label": "TF1",
+   "color": "#68BCB0",
+   "kind": "teleferik",
+   "opens": null
+  },
+  "TF2": {
+   "label": "TF2",
+   "color": "#68BCB0",
+   "kind": "teleferik",
+   "opens": null
+  }
+ },
+ "stations": [
+  {
+   "id": "15-temmuz",
+   "name": "15 Temmuz",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03688,
+   "lng": 28.81383,
+   "district": "Bağcılar",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "15-temmuz-sehitler-koprusu",
+   "name": "15 Temmuz Şehitler Köprüsü",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.03507,
+   "lng": 29.04367,
+   "district": "Üsküdar",
+   "year": 2009,
+   "years": {
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "29-ekim-cumhuriyet",
+   "name": "29 Ekim Cumhuriyet",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00612,
+   "lng": 28.81847,
+   "district": "Bahçelievler",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "4-levent",
+   "name": "4. Levent",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08619,
+   "lng": 29.00737,
+   "district": "Beşiktaş",
+   "year": 2000,
+   "years": {
+    "M2": 2000
+   },
+   "dup": false
+  },
+  {
+   "id": "50-yil-bastabya",
+   "name": "50. Yıl-Baştabya",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.08781,
+   "lng": 28.86692,
+   "district": "Esenler",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "60-yil-parki",
+   "name": "60. Yıl Parkı",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96958,
+   "lng": 29.05641,
+   "district": "Kadıköy",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "acibadem-m4",
+   "name": "Acıbadem",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00214,
+   "lng": 29.04427,
+   "district": "Kadıköy",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "acibadem-metrobus",
+   "name": "Acıbadem",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.01436,
+   "lng": 29.0576,
+   "district": "Üsküdar",
+   "year": 2009,
+   "years": {
+    "Metrobüs": 2009
+   },
+   "dup": true
+  },
+  {
+   "id": "akincilar",
+   "name": "Akıncılar",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01716,
+   "lng": 28.87144,
+   "district": "Güngören",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "aksaray",
+   "name": "Aksaray",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B",
+    "T1"
+   ],
+   "kinds": [
+    "metro",
+    "tramvay"
+   ],
+   "lat": 41.01122,
+   "lng": 28.95008,
+   "district": "Fatih",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989,
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "ali-fuat-basgil",
+   "name": "Ali Fuat Başgil",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.06845,
+   "lng": 28.8956,
+   "district": "Gaziosmanpaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "alibeykoy",
+   "name": "Alibeyköy",
+   "alt": [
+    "Alibeyköy Metro"
+   ],
+   "lines": [
+    "M7",
+    "T5"
+   ],
+   "kinds": [
+    "metro",
+    "tramvay"
+   ],
+   "lat": 41.07877,
+   "lng": 28.94946,
+   "district": "Eyüpsultan",
+   "year": 2020,
+   "years": {
+    "M7": 2020,
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "alibeykoy-cep-otogari",
+   "name": "Alibeyköy Cep Otogarı",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.08691,
+   "lng": 28.94393,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "alibeykoy-merkez",
+   "name": "Alibeyköy Merkez",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0737,
+   "lng": 28.94595,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "altinsehir",
+   "name": "Altınşehir",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0168,
+   "lng": 29.14056,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "altunizade",
+   "name": "Altunizade",
+   "alt": [],
+   "lines": [
+    "M5",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 41.02168,
+   "lng": 29.04861,
+   "district": "Üsküdar",
+   "year": 2009,
+   "years": {
+    "M5": 2017,
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "arnavutkoy-hastane",
+   "name": "Arnavutköy Hastane",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.179,
+   "lng": 28.74753,
+   "district": "Arnavutköy",
+   "year": 2024,
+   "years": {
+    "M11": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "asiyan",
+   "name": "Aşiyan",
+   "alt": [],
+   "lines": [
+    "F4"
+   ],
+   "kinds": [
+    "füniküler"
+   ],
+   "lat": 41.08157,
+   "lng": 29.05391,
+   "district": "Beşiktaş",
+   "year": 2022,
+   "years": {
+    "F4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "atakoy",
+   "name": "Ataköy",
+   "alt": [],
+   "lines": [
+    "M9",
+    "Marmaray"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray"
+   ],
+   "lat": 40.98007,
+   "lng": 28.85627,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "M9": 2024,
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "atakoy-sirinevler",
+   "name": "Ataköy-Şirinevler",
+   "alt": [
+    "Şirinevler"
+   ],
+   "lines": [
+    "M1A",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 40.99156,
+   "lng": 28.84645,
+   "district": "Bakırköy",
+   "year": 1995,
+   "years": {
+    "M1A": 1995,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "atalar",
+   "name": "Atalar",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.89883,
+   "lng": 29.16925,
+   "district": "Kartal",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "atasehir",
+   "name": "Ataşehir",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.99075,
+   "lng": 29.10414,
+   "district": "Ataşehir",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "ataturk-havalimani",
+   "name": "Atatürk Havalimanı",
+   "alt": [],
+   "lines": [
+    "M1A"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97971,
+   "lng": 28.82109,
+   "district": "Bakırköy",
+   "year": 2002,
+   "years": {
+    "M1A": 2002
+   },
+   "dup": false
+  },
+  {
+   "id": "ataturk-mahallesi",
+   "name": "Atatürk Mahallesi",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.05217,
+   "lng": 28.7986,
+   "district": "Küçükçekmece",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "ataturk-oto-sanayi",
+   "name": "Atatürk Oto Sanayi",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.11821,
+   "lng": 29.02439,
+   "district": "Sarıyer",
+   "year": 2009,
+   "years": {
+    "M2": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "avcilar-merkez",
+   "name": "Avcılar Merkez",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.98324,
+   "lng": 28.7267,
+   "district": "Avcılar",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "aydintepe",
+   "name": "Aydıntepe",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.85233,
+   "lng": 29.29328,
+   "district": "Tuzla",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "ayrilik-cesmesi",
+   "name": "Ayrılık Çeşmesi",
+   "alt": [],
+   "lines": [
+    "M4",
+    "Marmaray"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray"
+   ],
+   "lat": 41.0002,
+   "lng": 29.0304,
+   "district": "Kadıköy",
+   "year": 2013,
+   "years": {
+    "M4": 2013,
+    "Marmaray": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "aysekadin",
+   "name": "Ayşekadın",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96668,
+   "lng": 29.08652,
+   "district": "Kadıköy",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "ayvansaray",
+   "name": "Ayvansaray",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03951,
+   "lng": 28.94393,
+   "district": "Fatih",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "ayvansaray-eyupsultan",
+   "name": "Ayvansaray Eyüpsultan",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.0396,
+   "lng": 28.93845,
+   "district": "Eyüpsultan",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "bagcilar",
+   "name": "Bağcılar",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03218,
+   "lng": 28.86061,
+   "district": "Bağcılar",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "bagcilar-meydan",
+   "name": "Bağcılar Meydan",
+   "alt": [],
+   "lines": [
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03462,
+   "lng": 28.85656,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M1B": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "baglarbasi",
+   "name": "Bağlarbaşı",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02196,
+   "lng": 29.03665,
+   "district": "Üsküdar",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "bahariye",
+   "name": "Bahariye",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0585,
+   "lng": 28.79907,
+   "district": "Küçükçekmece",
+   "year": 2021,
+   "years": {
+    "M9": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "bahcelievler",
+   "name": "Bahçelievler",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 40.99536,
+   "lng": 28.86365,
+   "district": "Bahçelievler",
+   "year": 1999,
+   "years": {
+    "M1A": 1999,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "bakirkoy",
+   "name": "Bakırköy",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.98043,
+   "lng": 28.87239,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "bakirkoy-sahil",
+   "name": "Bakırköy Sahil",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97356,
+   "lng": 28.86799,
+   "district": "Bakırköy",
+   "year": 2024,
+   "years": {
+    "M3": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "balat",
+   "name": "Balat",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03399,
+   "lng": 28.9481,
+   "district": "Fatih",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "basak",
+   "name": "Başak",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.89033,
+   "lng": 29.17758,
+   "district": "Kartal",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "basak-konutlari",
+   "name": "Başak Konutları",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.09777,
+   "lng": 28.79146,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "bayrampasa-maltepe-m1a",
+   "name": "Bayrampaşa-Maltepe",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03408,
+   "lng": 28.9203,
+   "district": "Eyüpsultan",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989
+   },
+   "dup": true
+  },
+  {
+   "id": "bayrampasa-maltepe-metrobus",
+   "name": "Bayrampaşa-Maltepe",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.02413,
+   "lng": 28.92155,
+   "district": "Zeytinburnu",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": true
+  },
+  {
+   "id": "besyol",
+   "name": "Beşyol",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99464,
+   "lng": 28.79491,
+   "district": "Küçükçekmece",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "beyazit-kapalicarsi",
+   "name": "Beyazıt-Kapalıçarşı",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00929,
+   "lng": 28.96512,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "beykent",
+   "name": "Beykent",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.01942,
+   "lng": 28.63113,
+   "district": "Büyükçekmece",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "beylikduzu",
+   "name": "Beylikdüzü",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.00965,
+   "lng": 28.65707,
+   "district": "Esenyurt",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "beylikduzu-belediye",
+   "name": "Beylikdüzü Belediye",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.01237,
+   "lng": 28.64969,
+   "district": "Esenyurt",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "beylikduzu-sondurak",
+   "name": "Beylikdüzü Sondurak",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.02177,
+   "lng": 28.62541,
+   "district": "Büyükçekmece",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "bogazici-universitesi-hisarustu",
+   "name": "Boğaziçi Üniversitesi/Hisarüstü",
+   "alt": [
+    "Rumeli Hisarüstü"
+   ],
+   "lines": [
+    "M6",
+    "F4"
+   ],
+   "kinds": [
+    "metro",
+    "füniküler"
+   ],
+   "lat": 41.08519,
+   "lng": 29.04582,
+   "district": "Beşiktaş",
+   "year": 2015,
+   "years": {
+    "M6": 2015,
+    "F4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "bosna-cukurcesme",
+   "name": "Bosna-Çukurçeşme",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.06176,
+   "lng": 28.90203,
+   "district": "Bayrampaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "bostanci-m4",
+   "name": "Bostancı",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96451,
+   "lng": 29.10509,
+   "district": "Kadıköy",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "bostanci-m8",
+   "name": "Bostancı",
+   "alt": [],
+   "lines": [
+    "M8",
+    "Marmaray"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray"
+   ],
+   "lat": 40.9528,
+   "lng": 29.09581,
+   "district": "Kadıköy",
+   "year": 2019,
+   "years": {
+    "M8": 2023,
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "bulgurlu",
+   "name": "Bulgurlu",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01644,
+   "lng": 29.07629,
+   "district": "Üsküdar",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "burhaniye",
+   "name": "Burhaniye",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.032,
+   "lng": 29.04701,
+   "district": "Üsküdar",
+   "year": 2009,
+   "years": {
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "caglayan",
+   "name": "Çağlayan",
+   "alt": [],
+   "lines": [
+    "M7",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 41.06895,
+   "lng": 28.98089,
+   "district": "Şişli",
+   "year": 2008,
+   "years": {
+    "M7": 2020,
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "cakmak",
+   "name": "Çakmak",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02177,
+   "lng": 29.11842,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "cankurtaran",
+   "name": "Cankurtaran",
+   "alt": [],
+   "lines": [
+    "T6"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00558,
+   "lng": 28.98297,
+   "district": "Fatih",
+   "year": 2024,
+   "years": {
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "capa-sehremini",
+   "name": "Çapa-Şehremini",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01526,
+   "lng": 28.93334,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "carsi",
+   "name": "Çarşı",
+   "alt": [],
+   "lines": [
+    "M5",
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02661,
+   "lng": 29.09718,
+   "district": "Ümraniye",
+   "year": 2017,
+   "years": {
+    "M5": 2017,
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "cayirova",
+   "name": "Çayırova",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.81054,
+   "lng": 29.34743,
+   "district": "Çayırova",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "cebeci",
+   "name": "Cebeci",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.11242,
+   "lng": 28.85752,
+   "district": "Sultangazi",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "cekmekoy",
+   "name": "Çekmeköy",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01463,
+   "lng": 29.18948,
+   "district": "Çekmeköy",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "cemberlitas",
+   "name": "Çemberlitaş",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00848,
+   "lng": 28.97119,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "cennet-mahallesi",
+   "name": "Cennet Mahallesi",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.98541,
+   "lng": 28.78312,
+   "district": "Bakırköy",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "cerrahpasa",
+   "name": "Cerrahpaşa",
+   "alt": [],
+   "lines": [
+    "T6"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00278,
+   "lng": 28.94024,
+   "district": "Fatih",
+   "year": 2024,
+   "years": {
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "cevizli",
+   "name": "Cevizli",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.91005,
+   "lng": 29.15616,
+   "district": "Kartal",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "cevizlibag",
+   "name": "Cevizlibağ",
+   "alt": [],
+   "lines": [
+    "T1",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "tramvay",
+    "metrobüs"
+   ],
+   "lat": 41.01653,
+   "lng": 28.91167,
+   "district": "Zeytinburnu",
+   "year": 1994,
+   "years": {
+    "T1": 1994,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "cibali",
+   "name": "Cibali",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02422,
+   "lng": 28.96024,
+   "district": "Fatih",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "cihangir-universite-mah",
+   "name": "Cihangir-Üniversite Mah.",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99056,
+   "lng": 28.71409,
+   "district": "Avcılar",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "circir-mahallesi",
+   "name": "Çırçır Mahallesi",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07994,
+   "lng": 28.93619,
+   "district": "Eyüpsultan",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "cobancesme",
+   "name": "Çobançeşme",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.9997,
+   "lng": 28.82252,
+   "district": "Bahçelievler",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "cumhuriyet-mahallesi-metrobus",
+   "name": "Cumhuriyet Mahallesi",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.01526,
+   "lng": 28.6422,
+   "district": "Esenyurt",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "cumhuriyet-mahallesi-t4",
+   "name": "Cumhuriyet Mahallesi",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.08456,
+   "lng": 28.87156,
+   "district": "Esenler",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": true
+  },
+  {
+   "id": "darica",
+   "name": "Darıca",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.79145,
+   "lng": 29.39195,
+   "district": "Darıca",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "darulaceze-perpa",
+   "name": "Darülaceze-Perpa",
+   "alt": [
+    "Darülaceze - Perpa"
+   ],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.0623,
+   "lng": 28.96762,
+   "district": "Kağıthane",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "darussafaka",
+   "name": "Darüşşafaka",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.12934,
+   "lng": 29.02523,
+   "district": "Sarıyer",
+   "year": 2010,
+   "years": {
+    "M2": 2010
+   },
+   "dup": false
+  },
+  {
+   "id": "davutpasa-ytu",
+   "name": "Davutpaşa-YTÜ",
+   "alt": [
+    "Davutpaşa - YTÜ"
+   ],
+   "lines": [
+    "M1A"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02051,
+   "lng": 28.90025,
+   "district": "Güngören",
+   "year": 1994,
+   "years": {
+    "M1A": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "demirkapi",
+   "name": "Demirkapı",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03697,
+   "lng": 28.92334,
+   "district": "Eyüpsultan",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "dogu-sanayi",
+   "name": "Doğu Sanayi",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01499,
+   "lng": 28.81776,
+   "district": "Bahçelievler",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "dtm-istanbul-fuar-merkezi",
+   "name": "DTM-İstanbul Fuar Merkezi",
+   "alt": [],
+   "lines": [
+    "M1A"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.98667,
+   "lng": 28.82847,
+   "district": "Bakırköy",
+   "year": 2002,
+   "years": {
+    "M1A": 2002
+   },
+   "dup": false
+  },
+  {
+   "id": "dudullu",
+   "name": "Dudullu",
+   "alt": [],
+   "lines": [
+    "M5",
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01531,
+   "lng": 29.163,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018,
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "edirnekapi",
+   "name": "Edirnekapı",
+   "alt": [],
+   "lines": [
+    "T4",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "tramvay",
+    "metrobüs"
+   ],
+   "lat": 41.0325,
+   "lng": 28.93203,
+   "district": "Eyüpsultan",
+   "year": 2007,
+   "years": {
+    "T4": 2007,
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "emin-ali-pasa",
+   "name": "Emin Ali Paşa",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96062,
+   "lng": 29.09331,
+   "district": "Kadıköy",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "eminonu",
+   "name": "Eminönü",
+   "alt": [],
+   "lines": [
+    "T1",
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01784,
+   "lng": 28.9716,
+   "district": "Fatih",
+   "year": 1996,
+   "years": {
+    "T1": 1996,
+    "T5": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "emniyet-fatih",
+   "name": "Emniyet-Fatih",
+   "alt": [
+    "Emniyet - Fatih"
+   ],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01743,
+   "lng": 28.93964,
+   "district": "Fatih",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989
+   },
+   "dup": false
+  },
+  {
+   "id": "erenkoy",
+   "name": "Erenköy",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.97166,
+   "lng": 29.07641,
+   "district": "Kadıköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "esenkent",
+   "name": "Esenkent",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.92073,
+   "lng": 29.16627,
+   "district": "Maltepe",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "esenler",
+   "name": "Esenler",
+   "alt": [],
+   "lines": [
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03752,
+   "lng": 28.88846,
+   "district": "Esenler",
+   "year": 1989,
+   "years": {
+    "M1B": 1989
+   },
+   "dup": false
+  },
+  {
+   "id": "etiler",
+   "name": "Etiler",
+   "alt": [],
+   "lines": [
+    "M6"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08248,
+   "lng": 29.0376,
+   "district": "Beşiktaş",
+   "year": 2015,
+   "years": {
+    "M6": 2015
+   },
+   "dup": false
+  },
+  {
+   "id": "eyupsultan-devlet-hastanesi",
+   "name": "Eyüpsultan Devlet Hastanesi",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.05678,
+   "lng": 28.94119,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "eyupsultan-teleferik",
+   "name": "Eyüpsultan Teleferik",
+   "alt": [
+    "Eyüp"
+   ],
+   "lines": [
+    "T5",
+    "TF2"
+   ],
+   "kinds": [
+    "tramvay",
+    "teleferik"
+   ],
+   "lat": 41.05014,
+   "lng": 28.93476,
+   "district": "Eyüpsultan",
+   "year": 2006,
+   "years": {
+    "T5": 2021,
+    "TF2": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "fener",
+   "name": "Fener",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02865,
+   "lng": 28.9544,
+   "district": "Fatih",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "feneryolu",
+   "name": "Feneryolu",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.97889,
+   "lng": 29.04891,
+   "district": "Kadıköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "feshane",
+   "name": "Feshane",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.04557,
+   "lng": 28.93786,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "fetihkapi",
+   "name": "Fetihkapı",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0215,
+   "lng": 28.925,
+   "district": "Zeytinburnu",
+   "year": 2009,
+   "years": {
+    "T4": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "fevzi-cakmak-hastane",
+   "name": "Fevzi Çakmak-Hastane",
+   "alt": [
+    "Fevzi Çakmak - Hastane"
+   ],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.88879,
+   "lng": 29.26268,
+   "district": "Pendik",
+   "year": 2022,
+   "years": {
+    "M4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "fikirtepe",
+   "name": "Fikirtepe",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99364,
+   "lng": 29.04701,
+   "district": "Kadıköy",
+   "year": 2009,
+   "years": {
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "finans-merkezi",
+   "name": "Finans Merkezi",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.99925,
+   "lng": 29.11069,
+   "district": "Ümraniye",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "findikli-msu",
+   "name": "Fındıklı-MSÜ",
+   "alt": [
+    "Fındıklı - MSÜ"
+   ],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03155,
+   "lng": 28.98952,
+   "district": "Beyoğlu",
+   "year": 2005,
+   "years": {
+    "T1": 2005
+   },
+   "dup": false
+  },
+  {
+   "id": "findikzade",
+   "name": "Fındıkzade",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01182,
+   "lng": 28.94048,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "fistikagaci",
+   "name": "Fıstıkağacı",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02838,
+   "lng": 29.02856,
+   "district": "Üsküdar",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "florya-akvaryum",
+   "name": "Florya Akvaryum",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.96786,
+   "lng": 28.79705,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "florya-marmaray",
+   "name": "Florya",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.97301,
+   "lng": 28.78765,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "florya-metrobus",
+   "name": "Florya",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.98686,
+   "lng": 28.78884,
+   "district": "Küçükçekmece",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": true
+  },
+  {
+   "id": "fulya",
+   "name": "Fulya",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.06185,
+   "lng": 29.00761,
+   "district": "Beşiktaş",
+   "year": 2023,
+   "years": {
+    "M7": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "galatasaray-lisesi",
+   "name": "Galatasaray Lisesi",
+   "alt": [],
+   "lines": [
+    "T2"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03363,
+   "lng": 28.97761,
+   "district": "Beyoğlu",
+   "year": 1990,
+   "years": {
+    "T2": 1990
+   },
+   "dup": false
+  },
+  {
+   "id": "gayrettepe",
+   "name": "Gayrettepe",
+   "alt": [],
+   "lines": [
+    "M2",
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.068,
+   "lng": 29.01094,
+   "district": "Şişli",
+   "year": 2000,
+   "years": {
+    "M2": 2000,
+    "M11": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "gebze",
+   "name": "Gebze",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.78403,
+   "lng": 29.41076,
+   "district": "Gebze",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "giyimkent-tekstilkent",
+   "name": "Giyimkent-Tekstilkent",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07126,
+   "lng": 28.86692,
+   "district": "Esenler",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "gokturk",
+   "name": "Göktürk",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.17701,
+   "lng": 28.88382,
+   "district": "Eyüpsultan",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "goztepe-m4",
+   "name": "Göztepe",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.994,
+   "lng": 29.07057,
+   "district": "Üsküdar",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "goztepe-m7",
+   "name": "Göztepe",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.05669,
+   "lng": 28.84799,
+   "district": "Bağcılar",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": true
+  },
+  {
+   "id": "goztepe-marmaray",
+   "name": "Göztepe",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.97926,
+   "lng": 29.0626,
+   "district": "Kadıköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "gtu-fatih",
+   "name": "GTÜ-Fatih",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.80773,
+   "lng": 29.36386,
+   "district": "Gebze",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "gulhane",
+   "name": "Gülhane",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01219,
+   "lng": 28.97845,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "gulsuyu",
+   "name": "Gülsuyu",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.92371,
+   "lng": 29.15461,
+   "district": "Maltepe",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "gunestepe",
+   "name": "Güneştepe",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02892,
+   "lng": 28.86097,
+   "district": "Güngören",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "gungoren",
+   "name": "Güngören",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01526,
+   "lng": 28.87751,
+   "district": "Güngören",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "guzelyali",
+   "name": "Güzelyalı",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.85695,
+   "lng": 29.28363,
+   "district": "Pendik",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "guzelyurt",
+   "name": "Güzelyurt",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.0064,
+   "lng": 28.66588,
+   "district": "Beylikdüzü",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "haci-sukru",
+   "name": "Hacı Şükrü",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.09333,
+   "lng": 28.86382,
+   "district": "Sultangazi",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "haciosman",
+   "name": "Hacıosman",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.13965,
+   "lng": 29.03058,
+   "district": "Sarıyer",
+   "year": 2011,
+   "years": {
+    "M2": 2011
+   },
+   "dup": false
+  },
+  {
+   "id": "halic",
+   "name": "Haliç",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02259,
+   "lng": 28.96666,
+   "district": "Beyoğlu",
+   "year": 2014,
+   "years": {
+    "M2": 2014
+   },
+   "dup": false
+  },
+  {
+   "id": "halicioglu",
+   "name": "Halıcıoğlu",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.0491,
+   "lng": 28.94667,
+   "district": "Beyoğlu",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "halkali",
+   "name": "Halkalı",
+   "alt": [],
+   "lines": [
+    "M11",
+    "Marmaray"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray"
+   ],
+   "lat": 41.01915,
+   "lng": 28.76741,
+   "district": "Küçükçekmece",
+   "year": 2019,
+   "years": {
+    "M11": 2026,
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "halkali-caddesi",
+   "name": "Halkalı Caddesi",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04493,
+   "lng": 28.80633,
+   "district": "Küçükçekmece",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "halkali-stadi",
+   "name": "Halkalı Stadı",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0566,
+   "lng": 28.77455,
+   "district": "Küçükçekmece",
+   "year": 2026,
+   "years": {
+    "M11": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "haramidere",
+   "name": "Haramidere",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.00594,
+   "lng": 28.67326,
+   "district": "Beylikdüzü",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "haramidere-sanayi",
+   "name": "Haramidere Sanayi",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.00441,
+   "lng": 28.68516,
+   "district": "Esenyurt",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "hasanpasa",
+   "name": "Hasanpaşa",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96885,
+   "lng": 29.25495,
+   "district": "Sultanbeyli",
+   "year": 2026,
+   "years": {
+    "M5": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "hasdal",
+   "name": "Hasdal",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.12129,
+   "lng": 28.94702,
+   "district": "Eyüpsultan",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "haseki",
+   "name": "Haseki",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01101,
+   "lng": 28.9431,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "hastane-adliye",
+   "name": "Hastane Adliye",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.91629,
+   "lng": 29.17818,
+   "district": "Kartal",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "haznedar",
+   "name": "Haznedar",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00468,
+   "lng": 28.87192,
+   "district": "Bahçelievler",
+   "year": 2024,
+   "years": {
+    "M3": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "huseyin-aga-camii",
+   "name": "Hüseyin Ağa Camii",
+   "alt": [],
+   "lines": [
+    "T2"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03489,
+   "lng": 28.98071,
+   "district": "Beyoğlu",
+   "year": 1990,
+   "years": {
+    "T2": 1990
+   },
+   "dup": false
+  },
+  {
+   "id": "huzur",
+   "name": "Huzur",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02259,
+   "lng": 29.15949,
+   "district": "Ümraniye",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "huzurevi",
+   "name": "Huzurevi",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.92986,
+   "lng": 29.14663,
+   "district": "Maltepe",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "ibb-sosyal-tesisler",
+   "name": "İBB Sosyal Tesisler",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.97808,
+   "lng": 28.74515,
+   "district": "Avcılar",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "ibn-haldun-universitesi",
+   "name": "İbn Haldun Üniversitesi",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.13965,
+   "lng": 28.7936,
+   "district": "Başakşehir",
+   "year": 2026,
+   "years": {
+    "M11": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "icerenkoy",
+   "name": "İçerenköy",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97917,
+   "lng": 29.12604,
+   "district": "Ataşehir",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "icmeler",
+   "name": "İçmeler",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.84573,
+   "lng": 29.30006,
+   "district": "Tuzla",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "idealtepe",
+   "name": "İdealtepe",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.93791,
+   "lng": 29.11438,
+   "district": "Maltepe",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "ihlamurkuyu",
+   "name": "Ihlamurkuyu",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01988,
+   "lng": 29.13068,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "ihsaniye",
+   "name": "İhsaniye",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.24296,
+   "lng": 28.80907,
+   "district": "Eyüpsultan",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "ikitelli-sanayi",
+   "name": "İkitelli Sanayi",
+   "alt": [],
+   "lines": [
+    "M3",
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07121,
+   "lng": 28.80366,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M3": 2013,
+    "M9": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "ilkyuva",
+   "name": "İlkyuva",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01173,
+   "lng": 28.86573,
+   "district": "Bahçelievler",
+   "year": 2024,
+   "years": {
+    "M3": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "imam-hatip-lisesi",
+   "name": "İmam Hatip Lisesi",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01617,
+   "lng": 29.15187,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "imes",
+   "name": "İMES",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00024,
+   "lng": 29.15592,
+   "district": "Ümraniye",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "incirli",
+   "name": "İncirli",
+   "alt": [
+    "Bakırköy-İncirli"
+   ],
+   "lines": [
+    "M1A",
+    "M3",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 40.99756,
+   "lng": 28.87505,
+   "district": "Bakırköy",
+   "year": 1994,
+   "years": {
+    "M1A": 1994,
+    "M3": 2024,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "istanbul-havalimani",
+   "name": "İstanbul Havalimanı",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.25599,
+   "lng": 28.74265,
+   "district": "Arnavutköy",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "istoc",
+   "name": "İSTOÇ",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.06511,
+   "lng": 28.82609,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "itu-ayazaga",
+   "name": "İTÜ-Ayazağa",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.1079,
+   "lng": 29.02106,
+   "district": "Sarıyer",
+   "year": 2009,
+   "years": {
+    "M2": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "kabatas",
+   "name": "Kabataş",
+   "alt": [],
+   "lines": [
+    "T1",
+    "F1"
+   ],
+   "kinds": [
+    "tramvay",
+    "füniküler"
+   ],
+   "lat": 41.03417,
+   "lng": 28.99243,
+   "district": "Beyoğlu",
+   "year": 2006,
+   "years": {
+    "T1": 2006,
+    "F1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "kadikoy",
+   "name": "Kadıköy",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.99047,
+   "lng": 29.02225,
+   "district": "Kadıköy",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "kagithane",
+   "name": "Kağıthane",
+   "alt": [],
+   "lines": [
+    "M7",
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07994,
+   "lng": 28.97488,
+   "district": "Kağıthane",
+   "year": 2020,
+   "years": {
+    "M7": 2020,
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "karadeniz",
+   "name": "Karadeniz",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.07515,
+   "lng": 28.88239,
+   "district": "Bayrampaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "karadeniz-mahallesi",
+   "name": "Karadeniz Mahallesi",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08112,
+   "lng": 28.87525,
+   "district": "Gaziosmanpaşa",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "karakoy",
+   "name": "Karaköy",
+   "alt": [],
+   "lines": [
+    "T1",
+    "F2"
+   ],
+   "kinds": [
+    "tramvay",
+    "füniküler"
+   ],
+   "lat": 41.02313,
+   "lng": 28.97422,
+   "district": "Beyoğlu",
+   "year": 1875,
+   "years": {
+    "T1": 2005,
+    "F2": 1875
+   },
+   "dup": false
+  },
+  {
+   "id": "kargo-terminali",
+   "name": "Kargo Terminali",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.25554,
+   "lng": 28.71278,
+   "district": "Arnavutköy",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kartal-m4",
+   "name": "Kartal",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.90643,
+   "lng": 29.21115,
+   "district": "Kartal",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "kartal-marmaray",
+   "name": "Kartal",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.88879,
+   "lng": 29.19115,
+   "district": "Kartal",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "kayasehir",
+   "name": "Kayaşehir",
+   "alt": [
+    "Kayaşehir Merkez"
+   ],
+   "lines": [
+    "M3",
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.11817,
+   "lng": 28.76592,
+   "district": "Başakşehir",
+   "year": 2023,
+   "years": {
+    "M3": 2023,
+    "M11": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "kayisdagi",
+   "name": "Kayışdağı",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.98468,
+   "lng": 29.13771,
+   "district": "Ataşehir",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kaynarca",
+   "name": "Kaynarca",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.87142,
+   "lng": 29.25602,
+   "district": "Pendik",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "kazim-karabekir-m12",
+   "name": "Kazım Karabekir",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04276,
+   "lng": 29.09878,
+   "district": "Ümraniye",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": true
+  },
+  {
+   "id": "kazim-karabekir-m7",
+   "name": "Kâzım Karabekir",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08528,
+   "lng": 28.90846,
+   "district": "Gaziosmanpaşa",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": true
+  },
+  {
+   "id": "kazlicesme",
+   "name": "Kazlıçeşme",
+   "alt": [],
+   "lines": [
+    "Marmaray",
+    "T6"
+   ],
+   "kinds": [
+    "marmaray",
+    "tramvay"
+   ],
+   "lat": 40.99265,
+   "lng": 28.91697,
+   "district": "Zeytinburnu",
+   "year": 2013,
+   "years": {
+    "Marmaray": 2013,
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "kemerburgaz",
+   "name": "Kemerburgaz",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.1591,
+   "lng": 28.91036,
+   "district": "Eyüpsultan",
+   "year": 2023,
+   "years": {
+    "M11": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kiptas-venezia",
+   "name": "KİPTAŞ Venezia",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0813,
+   "lng": 28.87454,
+   "district": "Esenler",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "kirazli",
+   "name": "Kirazlı",
+   "alt": [],
+   "lines": [
+    "M1B",
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03209,
+   "lng": 28.84311,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M1B": 2013,
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "kisikli",
+   "name": "Kısıklı",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02232,
+   "lng": 29.06224,
+   "district": "Üsküdar",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "kocamustafapasa",
+   "name": "Kocamustafapaşa",
+   "alt": [],
+   "lines": [
+    "T6"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 40.99997,
+   "lng": 28.9331,
+   "district": "Fatih",
+   "year": 2024,
+   "years": {
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "kocatepe",
+   "name": "Kocatepe",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04846,
+   "lng": 28.89549,
+   "district": "Bayrampaşa",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989
+   },
+   "dup": false
+  },
+  {
+   "id": "kozyatagi",
+   "name": "Kozyatağı",
+   "alt": [],
+   "lines": [
+    "M4",
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97645,
+   "lng": 29.09962,
+   "district": "Ataşehir",
+   "year": 2012,
+   "years": {
+    "M4": 2012,
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kucukbakkalkoy",
+   "name": "Küçükbakkalköy",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97917,
+   "lng": 29.11176,
+   "district": "Ataşehir",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kucukcekmece",
+   "name": "Küçükçekmece",
+   "alt": [],
+   "lines": [
+    "Marmaray",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "marmaray",
+    "metrobüs"
+   ],
+   "lat": 40.98758,
+   "lng": 28.7717,
+   "district": "Küçükçekmece",
+   "year": 2007,
+   "years": {
+    "Marmaray": 2019,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "kucukpazar",
+   "name": "Küçükpazar",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02096,
+   "lng": 28.96321,
+   "district": "Fatih",
+   "year": 2023,
+   "years": {
+    "T5": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "kucukyali-m4",
+   "name": "Küçükyalı",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.94886,
+   "lng": 29.12188,
+   "district": "Maltepe",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "kucukyali-marmaray",
+   "name": "Küçükyalı",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.94633,
+   "lng": 29.10712,
+   "district": "Maltepe",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "kumkapi",
+   "name": "Kumkapı",
+   "alt": [],
+   "lines": [
+    "T6"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00341,
+   "lng": 28.96321,
+   "district": "Fatih",
+   "year": 2024,
+   "years": {
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "kurtkoy",
+   "name": "Kurtköy",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.90987,
+   "lng": 29.29613,
+   "district": "Pendik",
+   "year": 2022,
+   "years": {
+    "M4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "laleli-universite",
+   "name": "Laleli-Üniversite",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00956,
+   "lng": 28.95869,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "levent",
+   "name": "Levent",
+   "alt": [],
+   "lines": [
+    "M2",
+    "M6"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07646,
+   "lng": 29.0141,
+   "district": "Şişli",
+   "year": 2000,
+   "years": {
+    "M2": 2000,
+    "M6": 2015
+   },
+   "dup": false
+  },
+  {
+   "id": "macka",
+   "name": "Maçka",
+   "alt": [],
+   "lines": [
+    "TF1"
+   ],
+   "kinds": [
+    "teleferik"
+   ],
+   "lat": 41.04349,
+   "lng": 28.99035,
+   "district": "Şişli",
+   "year": 1993,
+   "years": {
+    "TF1": 1993
+   },
+   "dup": false
+  },
+  {
+   "id": "mahmutbey",
+   "name": "Mahmutbey",
+   "alt": [],
+   "lines": [
+    "M3",
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.05489,
+   "lng": 28.83079,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M3": 2013,
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "maltepe-m4",
+   "name": "Maltepe",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.93574,
+   "lng": 29.13937,
+   "district": "Maltepe",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": true
+  },
+  {
+   "id": "maltepe-marmaray",
+   "name": "Maltepe",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.92091,
+   "lng": 29.1333,
+   "district": "Maltepe",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "masko",
+   "name": "MASKO",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.06429,
+   "lng": 28.80395,
+   "district": "Başakşehir",
+   "year": 2021,
+   "years": {
+    "M9": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "mecidiyekoy",
+   "name": "Mecidiyeköy",
+   "alt": [
+    "Şişli-Mecidiyeköy"
+   ],
+   "lines": [
+    "M2",
+    "M7",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 41.06541,
+   "lng": 28.99341,
+   "district": "Şişli",
+   "year": 2000,
+   "years": {
+    "M2": 2000,
+    "M7": 2020,
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "meclis",
+   "name": "Meclis",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00983,
+   "lng": 29.19901,
+   "district": "Sancaktepe",
+   "year": 2024,
+   "years": {
+    "M5": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "mehmet-akif",
+   "name": "Mehmet Akif",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00585,
+   "lng": 28.88168,
+   "district": "Bahçelievler",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "menderes",
+   "name": "Menderes",
+   "alt": [],
+   "lines": [
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04267,
+   "lng": 28.87858,
+   "district": "Esenler",
+   "year": 2013,
+   "years": {
+    "M1B": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "merkez-efendi",
+   "name": "Merkez Efendi",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01038,
+   "lng": 28.90941,
+   "district": "Zeytinburnu",
+   "year": 1994,
+   "years": {
+    "T1": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "merter",
+   "name": "Merter",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 41.00784,
+   "lng": 28.89703,
+   "district": "Zeytinburnu",
+   "year": 1994,
+   "years": {
+    "M1A": 1994,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "merter-tekstil-merkezi",
+   "name": "Merter Tekstil Merkezi",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01155,
+   "lng": 28.88073,
+   "district": "Bahçelievler",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "mescid-i-selam",
+   "name": "Mescid-i Selam",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.11622,
+   "lng": 28.85109,
+   "district": "Sultangazi",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "metrokent",
+   "name": "Metrokent",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.10817,
+   "lng": 28.80157,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "mevlana",
+   "name": "Mevlana",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.99228,
+   "lng": 29.1533,
+   "district": "Ataşehir",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "mimar-sinan",
+   "name": "Mimar Sinan",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02503,
+   "lng": 28.81633,
+   "district": "Bağcılar",
+   "year": 2024,
+   "years": {
+    "M9": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "mithatpasa",
+   "name": "Mithatpaşa",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00341,
+   "lng": 28.89989,
+   "district": "Zeytinburnu",
+   "year": 1994,
+   "years": {
+    "T1": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "modoko",
+   "name": "MODOKO",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00739,
+   "lng": 29.16175,
+   "district": "Ümraniye",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "molla-gurani",
+   "name": "Molla Gürani",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02594,
+   "lng": 28.84811,
+   "district": "Bağcılar",
+   "year": 2024,
+   "years": {
+    "M3": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "mustafa-kemal",
+   "name": "Mustafa Kemal",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 41.00612,
+   "lng": 28.77396,
+   "district": "Küçükçekmece",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "mustafa-kemalpasa",
+   "name": "Mustafa Kemalpaşa",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99464,
+   "lng": 28.70695,
+   "district": "Avcılar",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "necip-fazil",
+   "name": "Necip Fazıl",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01608,
+   "lng": 29.17937,
+   "district": "Ümraniye",
+   "year": 2018,
+   "years": {
+    "M5": 2018
+   },
+   "dup": false
+  },
+  {
+   "id": "nispetiye",
+   "name": "Nispetiye",
+   "alt": [],
+   "lines": [
+    "M6"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07741,
+   "lng": 29.02404,
+   "district": "Beşiktaş",
+   "year": 2015,
+   "years": {
+    "M6": 2015
+   },
+   "dup": false
+  },
+  {
+   "id": "nurtepe",
+   "name": "Nurtepe",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07967,
+   "lng": 28.96357,
+   "district": "Kağıthane",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "odakule",
+   "name": "Odakule",
+   "alt": [],
+   "lines": [
+    "T2"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03164,
+   "lng": 28.97607,
+   "district": "Beyoğlu",
+   "year": 1990,
+   "years": {
+    "T2": 1990
+   },
+   "dup": false
+  },
+  {
+   "id": "okmeydani",
+   "name": "Okmeydanı",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.05669,
+   "lng": 28.96143,
+   "district": "Kağıthane",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "okmeydani-hastane",
+   "name": "Okmeydanı Hastane",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.06746,
+   "lng": 28.97654,
+   "district": "Şişli",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "olimpiyat",
+   "name": "Olimpiyat",
+   "alt": [
+    "Olimpiyatköy"
+   ],
+   "lines": [
+    "M9",
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07881,
+   "lng": 28.7683,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M9": 2013,
+    "M11": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "onurkent",
+   "name": "Onurkent",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.11351,
+   "lng": 28.7905,
+   "district": "Başakşehir",
+   "year": 2023,
+   "years": {
+    "M3": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "oruc-reis-yuzyil",
+   "name": "Oruç Reis-Yüzyıl",
+   "alt": [
+    "Oruç Reis - Yüzyıl"
+   ],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.06276,
+   "lng": 28.85573,
+   "district": "Esenler",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "osmanbey",
+   "name": "Osmanbey",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0528,
+   "lng": 28.98761,
+   "district": "Şişli",
+   "year": 2000,
+   "years": {
+    "M2": 2000
+   },
+   "dup": false
+  },
+  {
+   "id": "osmangazi",
+   "name": "Osmangazi",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.79932,
+   "lng": 29.38017,
+   "district": "Darıca",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "otogar",
+   "name": "Otogar",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04014,
+   "lng": 28.89453,
+   "district": "Bayrampaşa",
+   "year": 1994,
+   "years": {
+    "M1A": 1994,
+    "M1B": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "ozgurluk-meydani",
+   "name": "Özgürlük Meydanı",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.98179,
+   "lng": 28.8743,
+   "district": "Bakırköy",
+   "year": 2024,
+   "years": {
+    "M3": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "parseller",
+   "name": "Parseller",
+   "alt": [],
+   "lines": [
+    "M8"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03127,
+   "lng": 29.15258,
+   "district": "Ümraniye",
+   "year": 2023,
+   "years": {
+    "M8": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "pazartekke",
+   "name": "Pazartekke",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.01825,
+   "lng": 28.92715,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "pendik-m4",
+   "name": "Pendik",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.88852,
+   "lng": 29.2384,
+   "district": "Pendik",
+   "year": 2016,
+   "years": {
+    "M4": 2016
+   },
+   "dup": true
+  },
+  {
+   "id": "pendik-marmaray",
+   "name": "Pendik",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.88038,
+   "lng": 29.23174,
+   "district": "Pendik",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "piyer-loti",
+   "name": "Piyer Loti",
+   "alt": [],
+   "lines": [
+    "TF2"
+   ],
+   "kinds": [
+    "teleferik"
+   ],
+   "lat": 41.05344,
+   "lng": 28.93334,
+   "district": "Eyüpsultan",
+   "year": 2006,
+   "years": {
+    "TF2": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "rami",
+   "name": "Rami",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.04656,
+   "lng": 28.91548,
+   "district": "Bayrampaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "saadetdere-mahallesi",
+   "name": "Saadetdere Mahallesi",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99979,
+   "lng": 28.69302,
+   "district": "Esenyurt",
+   "year": 2012,
+   "years": {
+    "Metrobüs": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "sabiha-gokcen-havalimani",
+   "name": "Sabiha Gökçen Havalimanı",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.90643,
+   "lng": 29.31149,
+   "district": "Pendik",
+   "year": 2022,
+   "years": {
+    "M4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "sagmalcilar-m1a",
+   "name": "Sağmalcılar",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04086,
+   "lng": 28.90727,
+   "district": "Bayrampaşa",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989
+   },
+   "dup": true
+  },
+  {
+   "id": "sagmalcilar-t4",
+   "name": "Sağmalcılar",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.05733,
+   "lng": 28.90679,
+   "district": "Bayrampaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": true
+  },
+  {
+   "id": "sahrayicedit",
+   "name": "Sahrayıcedit",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97989,
+   "lng": 29.077,
+   "district": "Kadıköy",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "samandira-merkez",
+   "name": "Samandıra Merkez",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.98369,
+   "lng": 29.23162,
+   "district": "Sancaktepe",
+   "year": 2024,
+   "years": {
+    "M5": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "sanayi-mahallesi",
+   "name": "Sanayi Mahallesi",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.09415,
+   "lng": 29.00535,
+   "district": "Sarıyer",
+   "year": 2009,
+   "years": {
+    "M2": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "sancaktepe",
+   "name": "Sancaktepe",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.9921,
+   "lng": 29.22912,
+   "district": "Sancaktepe",
+   "year": 2024,
+   "years": {
+    "M5": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "sancaktepe-sehir-hastanesi",
+   "name": "Sancaktepe Şehir Hastanesi",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00097,
+   "lng": 29.21769,
+   "district": "Sancaktepe",
+   "year": 2026,
+   "years": {
+    "M5": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "sarigazi",
+   "name": "Sarıgazi",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0102,
+   "lng": 29.21269,
+   "district": "Sancaktepe",
+   "year": 2024,
+   "years": {
+    "M5": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "sefakoy",
+   "name": "Sefaköy",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.9988,
+   "lng": 28.79872,
+   "district": "Küçükçekmece",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "sehir-hastanesi",
+   "name": "Şehir Hastanesi",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.10328,
+   "lng": 28.77753,
+   "district": "Başakşehir",
+   "year": 2023,
+   "years": {
+    "M3": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "sehitlik",
+   "name": "Şehitlik",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.03417,
+   "lng": 28.92834,
+   "district": "Eyüpsultan",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "seyitnizam-aksemsettin",
+   "name": "Seyitnizam-Akşemsettin",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00422,
+   "lng": 28.90739,
+   "district": "Zeytinburnu",
+   "year": 1994,
+   "years": {
+    "T1": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "seyrantepe",
+   "name": "Seyrantepe",
+   "alt": [],
+   "lines": [
+    "M2",
+    "F3"
+   ],
+   "kinds": [
+    "metro",
+    "füniküler"
+   ],
+   "lat": 41.1022,
+   "lng": 28.99517,
+   "district": "Sarıyer",
+   "year": 2010,
+   "years": {
+    "M2": 2010,
+    "F3": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "silahtaraga-mahallesi",
+   "name": "Silahtarağa Mahallesi",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.06484,
+   "lng": 28.94298,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "sirkeci",
+   "name": "Sirkeci",
+   "alt": [],
+   "lines": [
+    "T1",
+    "Marmaray",
+    "T6"
+   ],
+   "kinds": [
+    "tramvay",
+    "marmaray"
+   ],
+   "lat": 41.01466,
+   "lng": 28.97718,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992,
+    "Marmaray": 2013,
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "sishane",
+   "name": "Şişhane",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0282,
+   "lng": 28.97285,
+   "district": "Beyoğlu",
+   "year": 2009,
+   "years": {
+    "M2": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "site",
+   "name": "Site",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.00848,
+   "lng": 29.11271,
+   "district": "Ümraniye",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "siteler",
+   "name": "Siteler",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08827,
+   "lng": 28.79669,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "soganli",
+   "name": "Soğanlı",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0206,
+   "lng": 28.86763,
+   "district": "Güngören",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "soganlik",
+   "name": "Soğanlık",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.91313,
+   "lng": 29.19234,
+   "district": "Kartal",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "sogutlucesme",
+   "name": "Söğütlüçeşme",
+   "alt": [],
+   "lines": [
+    "Marmaray",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "marmaray",
+    "metrobüs"
+   ],
+   "lat": 40.99138,
+   "lng": 29.03796,
+   "district": "Kadıköy",
+   "year": 2009,
+   "years": {
+    "Marmaray": 2019,
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "suadiye",
+   "name": "Suadiye",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.96053,
+   "lng": 29.0845,
+   "district": "Kadıköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "sukrubey",
+   "name": "Şükrübey",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.97962,
+   "lng": 28.73277,
+   "district": "Avcılar",
+   "year": 2007,
+   "years": {
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "sultanahmet",
+   "name": "Sultanahmet",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.00811,
+   "lng": 28.97547,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "sultanbeyli",
+   "name": "Sultanbeyli",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96605,
+   "lng": 29.2728,
+   "district": "Sultanbeyli",
+   "year": 2026,
+   "years": {
+    "M5": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "sultanciftligi",
+   "name": "Sultançiftliği",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.10618,
+   "lng": 28.86061,
+   "district": "Sultangazi",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "sureyya-plaji",
+   "name": "Süreyya Plajı",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.92679,
+   "lng": 29.12438,
+   "district": "Maltepe",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "taksim",
+   "name": "Taksim",
+   "alt": [],
+   "lines": [
+    "M2",
+    "F1",
+    "T2"
+   ],
+   "kinds": [
+    "metro",
+    "füniküler",
+    "tramvay"
+   ],
+   "lat": 41.03712,
+   "lng": 28.98571,
+   "district": "Beyoğlu",
+   "year": 1990,
+   "years": {
+    "M2": 2000,
+    "F1": 2006,
+    "T2": 1990
+   },
+   "dup": false
+  },
+  {
+   "id": "taskisla",
+   "name": "Taşkışla",
+   "alt": [],
+   "lines": [
+    "TF1"
+   ],
+   "kinds": [
+    "teleferik"
+   ],
+   "lat": 41.04475,
+   "lng": 28.99392,
+   "district": "Şişli",
+   "year": 1993,
+   "years": {
+    "TF1": 1993
+   },
+   "dup": false
+  },
+  {
+   "id": "taskopru",
+   "name": "Taşköprü",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.07253,
+   "lng": 28.88775,
+   "district": "Bayrampaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "tasoluk",
+   "name": "Taşoluk",
+   "alt": [],
+   "lines": [
+    "M11"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.20705,
+   "lng": 28.71564,
+   "district": "Arnavutköy",
+   "year": 2024,
+   "years": {
+    "M11": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "tavsantepe",
+   "name": "Tavşantepe",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.88201,
+   "lng": 29.24876,
+   "district": "Pendik",
+   "year": 2016,
+   "years": {
+    "M4": 2016
+   },
+   "dup": false
+  },
+  {
+   "id": "terazidere",
+   "name": "Terazidere",
+   "alt": [],
+   "lines": [
+    "M1A"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.03037,
+   "lng": 28.89799,
+   "district": "Esenler",
+   "year": 1994,
+   "years": {
+    "M1A": 1994
+   },
+   "dup": false
+  },
+  {
+   "id": "tersane",
+   "name": "Tersane",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.8612,
+   "lng": 29.2734,
+   "district": "Pendik",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "topcular",
+   "name": "Topçular",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.04159,
+   "lng": 28.91953,
+   "district": "Eyüpsultan",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "tophane",
+   "name": "Tophane",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02684,
+   "lng": 28.98023,
+   "district": "Beyoğlu",
+   "year": 2005,
+   "years": {
+    "T1": 2005
+   },
+   "dup": false
+  },
+  {
+   "id": "topkapi",
+   "name": "Topkapı",
+   "alt": [],
+   "lines": [
+    "T1",
+    "T4",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "tramvay",
+    "metrobüs"
+   ],
+   "lat": 41.01975,
+   "lng": 28.91905,
+   "district": "Zeytinburnu",
+   "year": 1992,
+   "years": {
+    "T1": 1992,
+    "T4": 2009,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "topkapi-ulubatli",
+   "name": "Topkapı Ulubatlı",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02386,
+   "lng": 28.9306,
+   "district": "Fatih",
+   "year": 1989,
+   "years": {
+    "M1A": 1989,
+    "M1B": 1989
+   },
+   "dup": false
+  },
+  {
+   "id": "toplu-konutlar",
+   "name": "Toplu Konutlar",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.10772,
+   "lng": 28.76801,
+   "district": "Başakşehir",
+   "year": 2023,
+   "years": {
+    "M3": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "tunel",
+   "name": "Tünel",
+   "alt": [],
+   "lines": [
+    "F2",
+    "T2"
+   ],
+   "kinds": [
+    "füniküler",
+    "tramvay"
+   ],
+   "lat": 41.02865,
+   "lng": 28.97458,
+   "district": "Beyoğlu",
+   "year": 1875,
+   "years": {
+    "F2": 1875,
+    "T2": 1990
+   },
+   "dup": false
+  },
+  {
+   "id": "turgut-ozal",
+   "name": "Turgut Özal",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08112,
+   "lng": 28.79764,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "tutuncu-mehmet-efendi",
+   "name": "Tütüncü Mehmet Efendi",
+   "alt": [],
+   "lines": [
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.97817,
+   "lng": 29.06617,
+   "district": "Kadıköy",
+   "year": 2026,
+   "years": {
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "tuzla",
+   "name": "Tuzla",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.82981,
+   "lng": 29.32267,
+   "district": "Tuzla",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "ucyuzlu",
+   "name": "Üçyüzlü",
+   "alt": [],
+   "lines": [
+    "M1B"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0367,
+   "lng": 28.87073,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M1B": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "uluyol-berec",
+   "name": "Uluyol-Bereç",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.05416,
+   "lng": 28.91024,
+   "district": "Gaziosmanpaşa",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "umraniye",
+   "name": "Ümraniye",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02476,
+   "lng": 29.08462,
+   "district": "Ümraniye",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "unalan",
+   "name": "Ünalan",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.99798,
+   "lng": 29.05998,
+   "district": "Üsküdar",
+   "year": 2012,
+   "years": {
+    "M4": 2012
+   },
+   "dup": false
+  },
+  {
+   "id": "universite",
+   "name": "Üniversite",
+   "alt": [],
+   "lines": [
+    "T5"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0699,
+   "lng": 28.94286,
+   "district": "Eyüpsultan",
+   "year": 2021,
+   "years": {
+    "T5": 2021
+   },
+   "dup": false
+  },
+  {
+   "id": "uskudar",
+   "name": "Üsküdar",
+   "alt": [],
+   "lines": [
+    "M5",
+    "Marmaray"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray"
+   ],
+   "lat": 41.02562,
+   "lng": 29.01297,
+   "district": "Üsküdar",
+   "year": 2013,
+   "years": {
+    "M5": 2017,
+    "Marmaray": 2013
+   },
+   "dup": false
+  },
+  {
+   "id": "uzuncayir",
+   "name": "Uzunçayır",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 40.99862,
+   "lng": 29.05629,
+   "district": "Kadıköy",
+   "year": 2009,
+   "years": {
+    "Metrobüs": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "vadistanbul",
+   "name": "Vadistanbul",
+   "alt": [],
+   "lines": [
+    "F3"
+   ],
+   "kinds": [
+    "füniküler"
+   ],
+   "lat": 41.10754,
+   "lng": 28.98821,
+   "district": "Sarıyer",
+   "year": 2017,
+   "years": {
+    "F3": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "vatan",
+   "name": "Vatan",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02557,
+   "lng": 28.92929,
+   "district": "Eyüpsultan",
+   "year": 2009,
+   "years": {
+    "T4": 2009
+   },
+   "dup": false
+  },
+  {
+   "id": "veysel-karani",
+   "name": "Veysel Karani",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.96912,
+   "lng": 29.24007,
+   "district": "Sancaktepe",
+   "year": 2026,
+   "years": {
+    "M5": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "veysel-karani-aksemsettin",
+   "name": "Veysel Karani-Akşemsettin",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0794,
+   "lng": 28.9281,
+   "district": "Eyüpsultan",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "vezneciler",
+   "name": "Vezneciler",
+   "alt": [],
+   "lines": [
+    "M2"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.01228,
+   "lng": 28.95988,
+   "district": "Fatih",
+   "year": 2014,
+   "years": {
+    "M2": 2014
+   },
+   "dup": false
+  },
+  {
+   "id": "yakacik-adnan-kahveci",
+   "name": "Yakacık-Adnan Kahveci",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.89648,
+   "lng": 29.22698,
+   "district": "Kartal",
+   "year": 2016,
+   "years": {
+    "M4": 2016
+   },
+   "dup": false
+  },
+  {
+   "id": "yamanevler",
+   "name": "Yamanevler",
+   "alt": [],
+   "lines": [
+    "M5"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.02431,
+   "lng": 29.10878,
+   "district": "Ümraniye",
+   "year": 2017,
+   "years": {
+    "M5": 2017
+   },
+   "dup": false
+  },
+  {
+   "id": "yavuz-selim",
+   "name": "Yavuz Selim",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.02358,
+   "lng": 28.86406,
+   "district": "Güngören",
+   "year": 2006,
+   "years": {
+    "T1": 2006
+   },
+   "dup": false
+  },
+  {
+   "id": "yayalar-seyhli",
+   "name": "Yayalar-Şeyhli",
+   "alt": [],
+   "lines": [
+    "M4"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.90363,
+   "lng": 29.27506,
+   "district": "Pendik",
+   "year": 2022,
+   "years": {
+    "M4": 2022
+   },
+   "dup": false
+  },
+  {
+   "id": "yedikule",
+   "name": "Yedikule",
+   "alt": [],
+   "lines": [
+    "T6"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 40.99337,
+   "lng": 28.92667,
+   "district": "Fatih",
+   "year": 2024,
+   "years": {
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "yeni-mahalle-t4",
+   "name": "Yeni Mahalle",
+   "alt": [],
+   "lines": [
+    "T4"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.1003,
+   "lng": 28.86287,
+   "district": "Sultangazi",
+   "year": 2007,
+   "years": {
+    "T4": 2007
+   },
+   "dup": true
+  },
+  {
+   "id": "yenibosna",
+   "name": "Yenibosna",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M9",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "metrobüs"
+   ],
+   "lat": 40.99044,
+   "lng": 28.83605,
+   "district": "Bakırköy",
+   "year": 1995,
+   "years": {
+    "M1A": 1995,
+    "M9": 2024,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "yenikapi",
+   "name": "Yenikapı",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "M1B",
+    "M2",
+    "Marmaray",
+    "T6"
+   ],
+   "kinds": [
+    "metro",
+    "marmaray",
+    "tramvay"
+   ],
+   "lat": 41.00544,
+   "lng": 28.95129,
+   "district": "Fatih",
+   "year": 2013,
+   "years": {
+    "M1A": 2014,
+    "M1B": 2014,
+    "M2": 2014,
+    "Marmaray": 2013,
+    "T6": 2024
+   },
+   "dup": false
+  },
+  {
+   "id": "yenimahalle-m3",
+   "name": "Yenimahalle",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.04041,
+   "lng": 28.83609,
+   "district": "Bağcılar",
+   "year": 2013,
+   "years": {
+    "M3": 2013
+   },
+   "dup": true
+  },
+  {
+   "id": "yenimahalle-m7",
+   "name": "Yenimahalle",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08383,
+   "lng": 28.89263,
+   "district": "Gaziosmanpaşa",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": true
+  },
+  {
+   "id": "yenimahalle-marmaray",
+   "name": "Yenimahalle",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.98179,
+   "lng": 28.88096,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": true
+  },
+  {
+   "id": "yenisahra",
+   "name": "Yenisahra",
+   "alt": [],
+   "lines": [
+    "M4",
+    "M12"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 40.98468,
+   "lng": 29.09111,
+   "district": "Kadıköy",
+   "year": 2012,
+   "years": {
+    "M4": 2012,
+    "M12": 2026
+   },
+   "dup": false
+  },
+  {
+   "id": "yesilkoy",
+   "name": "Yeşilköy",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.9627,
+   "lng": 28.8249,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "yesilpinar",
+   "name": "Yeşilpınar",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.08221,
+   "lng": 28.91834,
+   "district": "Eyüpsultan",
+   "year": 2020,
+   "years": {
+    "M7": 2020
+   },
+   "dup": false
+  },
+  {
+   "id": "yesilyurt",
+   "name": "Yeşilyurt",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.96551,
+   "lng": 28.83728,
+   "district": "Bakırköy",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "yildiz",
+   "name": "Yıldız",
+   "alt": [],
+   "lines": [
+    "M7"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.05398,
+   "lng": 29.00939,
+   "district": "Beşiktaş",
+   "year": 2023,
+   "years": {
+    "M7": 2023
+   },
+   "dup": false
+  },
+  {
+   "id": "yildiztepe",
+   "name": "Yıldıztepe",
+   "alt": [],
+   "lines": [
+    "M3"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.0196,
+   "lng": 28.85787,
+   "district": "Bağcılar",
+   "year": 2025,
+   "years": {
+    "M3": 2025
+   },
+   "dup": false
+  },
+  {
+   "id": "yunus",
+   "name": "Yunus",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.88463,
+   "lng": 29.21043,
+   "district": "Kartal",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "yusufpasa",
+   "name": "Yusufpaşa",
+   "alt": [],
+   "lines": [
+    "T1"
+   ],
+   "kinds": [
+    "tramvay"
+   ],
+   "lat": 41.0101,
+   "lng": 28.94667,
+   "district": "Fatih",
+   "year": 1992,
+   "years": {
+    "T1": 1992
+   },
+   "dup": false
+  },
+  {
+   "id": "zeytinburnu",
+   "name": "Zeytinburnu",
+   "alt": [],
+   "lines": [
+    "M1A",
+    "T1",
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metro",
+    "tramvay",
+    "metrobüs"
+   ],
+   "lat": 41.00229,
+   "lng": 28.89037,
+   "district": "Bakırköy",
+   "year": 1994,
+   "years": {
+    "M1A": 1994,
+    "T1": 1994,
+    "Metrobüs": 2007
+   },
+   "dup": false
+  },
+  {
+   "id": "zeytinburnu-fisekhane",
+   "name": "Zeytinburnu-Fişekhane",
+   "alt": [],
+   "lines": [
+    "Marmaray"
+   ],
+   "kinds": [
+    "marmaray"
+   ],
+   "lat": 40.98595,
+   "lng": 28.90536,
+   "district": "Zeytinburnu",
+   "year": 2019,
+   "years": {
+    "Marmaray": 2019
+   },
+   "dup": false
+  },
+  {
+   "id": "zincirlikuyu",
+   "name": "Zincirlikuyu",
+   "alt": [],
+   "lines": [
+    "Metrobüs"
+   ],
+   "kinds": [
+    "metrobüs"
+   ],
+   "lat": 41.06592,
+   "lng": 29.01297,
+   "district": "Beşiktaş",
+   "year": 2008,
+   "years": {
+    "Metrobüs": 2008
+   },
+   "dup": false
+  },
+  {
+   "id": "ziya-gokalp",
+   "name": "Ziya Gökalp",
+   "alt": [],
+   "lines": [
+    "M9"
+   ],
+   "kinds": [
+    "metro"
+   ],
+   "lat": 41.07434,
+   "lng": 28.78634,
+   "district": "Başakşehir",
+   "year": 2013,
+   "years": {
+    "M9": 2013
+   },
+   "dup": false
+  }
+ ],
+ "adjacency": {
+  "Adalar": [],
+  "Şile": [
+   "Beykoz",
+   "Pendik",
+   "Çekmeköy"
+  ],
+  "Silivri": [
+   "Büyükçekmece",
+   "Çatalca"
+  ],
+  "Büyükçekmece": [
+   "Arnavutköy",
+   "Beylikdüzü",
+   "Esenyurt",
+   "Silivri",
+   "Çatalca"
+  ],
+  "Çatalca": [
+   "Arnavutköy",
+   "Büyükçekmece",
+   "Silivri"
+  ],
+  "Tuzla": [
+   "Gebze",
+   "Pendik",
+   "Çayırova"
+  ],
+  "Pendik": [
+   "Kartal",
+   "Sancaktepe",
+   "Sultanbeyli",
+   "Tuzla",
+   "Çekmeköy",
+   "Şile"
+  ],
+  "Sultanbeyli": [
+   "Kartal",
+   "Pendik",
+   "Sancaktepe"
+  ],
+  "Kartal": [
+   "Maltepe",
+   "Pendik",
+   "Sancaktepe",
+   "Sultanbeyli"
+  ],
+  "Sancaktepe": [
+   "Ataşehir",
+   "Kartal",
+   "Maltepe",
+   "Pendik",
+   "Sultanbeyli",
+   "Çekmeköy",
+   "Ümraniye"
+  ],
+  "Çekmeköy": [
+   "Beykoz",
+   "Pendik",
+   "Sancaktepe",
+   "Ümraniye",
+   "Şile"
+  ],
+  "Maltepe": [
+   "Ataşehir",
+   "Kadıköy",
+   "Kartal",
+   "Sancaktepe"
+  ],
+  "Kadıköy": [
+   "Ataşehir",
+   "Maltepe",
+   "Üsküdar"
+  ],
+  "Ataşehir": [
+   "Kadıköy",
+   "Maltepe",
+   "Sancaktepe",
+   "Ümraniye",
+   "Üsküdar"
+  ],
+  "Üsküdar": [
+   "Ataşehir",
+   "Beykoz",
+   "Kadıköy",
+   "Ümraniye"
+  ],
+  "Ümraniye": [
+   "Ataşehir",
+   "Beykoz",
+   "Sancaktepe",
+   "Çekmeköy",
+   "Üsküdar"
+  ],
+  "Beykoz": [
+   "Çekmeköy",
+   "Ümraniye",
+   "Üsküdar",
+   "Şile"
+  ],
+  "Beyoğlu": [
+   "Beşiktaş",
+   "Eyüpsultan",
+   "Kağıthane",
+   "Şişli"
+  ],
+  "Beşiktaş": [
+   "Beyoğlu",
+   "Kağıthane",
+   "Sarıyer",
+   "Şişli"
+  ],
+  "Kağıthane": [
+   "Beyoğlu",
+   "Beşiktaş",
+   "Eyüpsultan",
+   "Sarıyer",
+   "Şişli"
+  ],
+  "Sarıyer": [
+   "Beşiktaş",
+   "Eyüpsultan",
+   "Kağıthane"
+  ],
+  "Şişli": [
+   "Beyoğlu",
+   "Beşiktaş",
+   "Kağıthane"
+  ],
+  "Arnavutköy": [
+   "Başakşehir",
+   "Büyükçekmece",
+   "Esenyurt",
+   "Eyüpsultan",
+   "Çatalca"
+  ],
+  "Avcılar": [
+   "Başakşehir",
+   "Beylikdüzü",
+   "Esenyurt",
+   "Küçükçekmece"
+  ],
+  "Bahçelievler": [
+   "Bakırköy",
+   "Bağcılar",
+   "Güngören",
+   "Küçükçekmece"
+  ],
+  "Bakırköy": [
+   "Bahçelievler",
+   "Güngören",
+   "Küçükçekmece",
+   "Zeytinburnu"
+  ],
+  "Bayrampaşa": [
+   "Esenler",
+   "Eyüpsultan",
+   "Gaziosmanpaşa",
+   "Zeytinburnu"
+  ],
+  "Bağcılar": [
+   "Bahçelievler",
+   "Başakşehir",
+   "Esenler",
+   "Güngören",
+   "Küçükçekmece"
+  ],
+  "Başakşehir": [
+   "Arnavutköy",
+   "Avcılar",
+   "Bağcılar",
+   "Esenler",
+   "Esenyurt",
+   "Eyüpsultan",
+   "Küçükçekmece",
+   "Sultangazi"
+  ],
+  "Beylikdüzü": [
+   "Avcılar",
+   "Büyükçekmece",
+   "Esenyurt"
+  ],
+  "Esenler": [
+   "Bayrampaşa",
+   "Bağcılar",
+   "Başakşehir",
+   "Gaziosmanpaşa",
+   "Güngören",
+   "Sultangazi",
+   "Zeytinburnu"
+  ],
+  "Esenyurt": [
+   "Arnavutköy",
+   "Avcılar",
+   "Başakşehir",
+   "Beylikdüzü",
+   "Büyükçekmece"
+  ],
+  "Eyüpsultan": [
+   "Arnavutköy",
+   "Bayrampaşa",
+   "Başakşehir",
+   "Beyoğlu",
+   "Fatih",
+   "Gaziosmanpaşa",
+   "Kağıthane",
+   "Sarıyer",
+   "Sultangazi",
+   "Zeytinburnu"
+  ],
+  "Fatih": [
+   "Eyüpsultan",
+   "Zeytinburnu"
+  ],
+  "Gaziosmanpaşa": [
+   "Bayrampaşa",
+   "Esenler",
+   "Eyüpsultan",
+   "Sultangazi"
+  ],
+  "Güngören": [
+   "Bahçelievler",
+   "Bakırköy",
+   "Bağcılar",
+   "Esenler",
+   "Zeytinburnu"
+  ],
+  "Sultangazi": [
+   "Başakşehir",
+   "Esenler",
+   "Eyüpsultan",
+   "Gaziosmanpaşa"
+  ],
+  "Zeytinburnu": [
+   "Bakırköy",
+   "Bayrampaşa",
+   "Esenler",
+   "Eyüpsultan",
+   "Fatih",
+   "Güngören"
+  ],
+  "Küçükçekmece": [
+   "Avcılar",
+   "Bahçelievler",
+   "Bakırköy",
+   "Bağcılar",
+   "Başakşehir"
+  ],
+  "Gebze": [
+   "Darıca",
+   "Tuzla",
+   "Çayırova"
+  ],
+  "Darıca": [
+   "Gebze",
+   "Çayırova"
+  ],
+  "Çayırova": [
+   "Darıca",
+   "Gebze",
+   "Tuzla"
+  ]
+ }
+}

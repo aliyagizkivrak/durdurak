@@ -1,0 +1,18 @@
+# Ham veri indirmeleri (tools/ betiklerinin girdileri)
+ext/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editör ve işletim sistemi
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Geçici çıktılar
+*.zip
+*.log
