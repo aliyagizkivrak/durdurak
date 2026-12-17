@@ -91,9 +91,18 @@ t('compare: passengers', () => {
   assert.strictEqual(r.pax.c, 'y'); assert.strictEqual(r.pax.dir, 'down'); assert.strictEqual(r.pax.text, '60B');
   r = F.compare('uskudar', 'kozyatagi', '2026-12-17');
   assert.strictEqual(r.pax.c, 'r');
-  r = F.compare('yenikapi', 'kozyatagi', '2026-12-17');
+  r = F.compare('zincirlikuyu', 'kozyatagi', '2026-12-17');   // Metrobüs: not in İBB's rail data
   assert.strictEqual(r.pax.c, 'n'); assert.strictEqual(r.pax.text, '—');
   assert.strictEqual(E.fmtPax(4250), '4,3B'); assert.strictEqual(E.fmtPax(4000), '4B'); assert.strictEqual(E.fmtPax(512), '<1B');
+});
+
+t('data: passengers from İBB 2025', () => {
+  const p = id => G.byId.get(id).pax;
+  assert(p('yenikapi') > 150000, 'Yenikapı sums M1, M2, Marmaray and T6');
+  assert(p('uskudar') > p('kadikoy'));
+  assert.strictEqual(p('zincirlikuyu'), null);   // Metrobüs only
+  assert.strictEqual(p('atasehir'), null);       // M12 opens Dec 2026
+  assert(DATA.stations.filter(s => s.pax != null).length > 240);
 });
 
 t('geometry: distance and direction', () => {

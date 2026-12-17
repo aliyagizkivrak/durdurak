@@ -38,13 +38,17 @@ node test.js
 ```
 pip install shapely
 python3 tools/build_stations.py <rotadle>/net.json <istanbul-districts.json> data/base.json
-python3 tools/build_data.py data/base.json <rotadle>/net.json data.js [yolcu.csv ...]
+python3 tools/build_data.py data/base.json <rotadle>/net.json <istanbul-districts.json> data.js [yolcu.csv ...]
 node test.js
 ```
 
 - `net.json`: Rotadle'nin ağ verisi (OpenStreetMap türevi). Yeni bir hat Rotadle'ye girince burada da yeniden üretmek yeterli; açılış tarihi olan hatlar (`opens`) o günden itibaren oyuna girer.
 - `istanbul-districts.json`: [ozanyerli/istanbul-districts-geojson](https://github.com/ozanyerli/istanbul-districts-geojson) (39 ilçe sınırı). Gebze, Darıca ve Çayırova'daki beş Marmaray durağının ilçesi betikte elle yazılı.
-- Yolcu CSV'si: İBB Açık Veri, [Raylı Sistemler İstasyon Bazlı Yolcu ve Yolculuk Sayıları](https://data.ibb.gov.tr/dataset/rayli-sistemler-istasyon-bazli-yolcu-ve-yolculuk-sayilari) (İBB Açık Veri Lisansı). Metrobüs bu veri setinde yok; bu duraklarda yolcu “—” görünür.
+- Yolcu CSV'si: İBB Açık Veri, [Raylı Sistemler İstasyon Bazlı Yolcu ve Yolculuk Sayıları](https://data.ibb.gov.tr/dataset/rayli-sistemler-istasyon-bazli-yolcu-ve-yolculuk-sayilari) (İBB Açık Veri Lisansı). Şu anki `data.js` 2025 dosyasından üretildi.
+  - Sayı, günlük ortalama geçiş (`passage_cnt`): her giriş ve hat için, istasyonun veride göründüğü günlerin ortalaması; aynı istasyonun bütün hatları ve girişleri toplanır.
+  - Veride Marmaray, M11 ve T6 (TCDD), Tünel (F2) de var. Metrobüs, F3, T2'nin durakları, TF1 Taşkışla ve 2026'da açılan duraklar yok; bunlarda “—” görünür. Metrobüsü de olan istasyonlarda sayı yalnızca raylı kısmı içerir.
+  - İstasyon adları girişlere bölünmüş ("Yenikapı Kuzey", "Sirkeci-3"); eşleştirme `tools/build_data.py` içindeki `CSV_LINES` ve `ALIAS` tablolarıyla yapılır. Betik eşleşmeyen satırları listeler.
+  - İlçe: İBB'nin `town` alanı, istasyon o ilçenin sınırına 300 m'den yakınsa sınır haritasının yerine geçer (sınırdaki istasyonlar). Daha uzaktaysa veri hatası sayılır; 2025 dosyasında örneğin bütün T5 durakları Fatih yazılı.
 - Açılış yılı, durağın kendi açılışıdır (Kurtköy 2022). Birden çok hattı olan istasyonda en erken yıl alınır. Marmaray durakları modern açılışlarını alır (2013 ya da 2019). Kaynaklar `tools/years.py` başında.
 
 ## Günlük cevap

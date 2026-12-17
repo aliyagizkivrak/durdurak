@@ -408,14 +408,14 @@
       '<li><b>Tür:</b> metro, tramvay, Marmaray, Metrobüs, füniküler, teleferik; kural hatlardakiyle aynı.</li>' +
       '<li><b>İlçe:</b> aynı ilçe yeşil, komşu ilçe sarı.</li>' +
       '<li><b>Yıl:</b> durağın açıldığı yıl. 3 yıl içindeyse sarı; ok gizemli durağın daha yeni mi eski mi olduğunu gösterir.</li>' +
-      '<li><b>Yolcu:</b> günlük ortalama yolcu. %25 içindeyse sarı; ok daha çok mu az mı olduğunu gösterir. Verisi olmayan duraklarda “—” yazar.</li>' +
+      '<li><b>Yolcu:</b> 2025’te günde ortalama kaç kişinin girdiği (bütün hatlar toplamı). %25 içindeyse sarı; ok gizemli durakta daha çok mu az mı olduğunu gösterir. Metrobüs ve bu yıl açılan duraklar için veri yok; orada “—” yazar.</li>' +
       '<li><b>Mesafe:</b> kuş uçuşu km; ok gizemli durağın yönünü gösterir.</li></ul>' +
       '<h3 class="cap">Örnek</h3>' +
       '<div class="grow"><div class="rh"><span class="n">01</span><span>AYRILIK ÇEŞMESİ</span></div><div class="cells">' + cells(ex, false) + '</div></div>' +
       '<p>Gizemli durak M4 ya da Marmaray hatlarından birinde ama ikisinde birden değil; o da Kadıköy’de, o da 2013’te açılmış; daha az yolcusu var ve güneydoğuda, 6,3 km uzakta.</p>' +
       '<p>Aynı adı taşıyan farklı duraklarda (Kartal M4 ile Kartal Marmaray gibi) hangisini kastettiğin sorulur. Listede olmayan bir ad yazarsan bakiyen düşmez.</p>' +
       '<p>Yeni bulmaca her gece yarısı (İstanbul saati) gelir.</p>' +
-      '<p class="src">Veri: istasyon ve hatlar © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap katkıcıları</a> (ODbL); yolcu sayıları İBB Açık Veri (İBB Açık Veri Lisansı); açılış yılları hat ve istasyon sayfalarından derlendi. Ağ verisi ' + esc(DATA.built) + ' tarihli.</p>' +
+      '<p class="src">Veri: istasyon ve hatlar © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap katkıcıları</a> (ODbL); yolcu sayıları İBB Açık Veri, 2025 (İBB Açık Veri Lisansı); ilçe sınırları OpenStreetMap; açılış yılları hat ve istasyon sayfalarından derlendi. Ağ verisi ' + esc(DATA.built) + ' tarihli.</p>' +
       '</div>', 'mhelp');
   }
 
