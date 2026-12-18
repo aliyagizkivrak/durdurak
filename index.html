@@ -3,193 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>istanble · Her gün iki İstanbul bulmacası</title>
-<meta name="description" content="Rotadle: iki durak arasındaki en hızlı rotayı bul. Durdurak: günün gizemli istasyonunu 6 binişte bul. Her gece yarısı yeni bulmacalar.">
-<meta name="theme-color" content="#0C0C0E">
-<meta property="og:title" content="istanble">
-<meta property="og:description" content="Her gün iki küçük İstanbul bulmacası: Rotadle ve Durdurak.">
+<title>Durdurak · Günün gizemli durağı</title>
+<meta name="description" content="Her gün bir İstanbul raylı sistem ya da Metrobüs durağı. Kartında 6 biniş var; gizemli durağa en az aktarmayla ulaş.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:title" content="Durdurak">
+<meta property="og:description" content="Bakalım bugünkü yolculuğun nereye? Günün gizemli İstanbul durağını 6 binişte bul.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-/* Barlow Condensed and JetBrains Mono come from the Durdurak folder on this site (SIL OFL 1.1). */
-@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(/durdurak/fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
-@font-face{font-family:'Barlow Condensed';font-weight:700;font-display:swap;src:url(/durdurak/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(/durdurak/fonts/barlow-condensed-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
-@font-face{font-family:'Barlow Condensed';font-weight:600;font-display:swap;src:url(/durdurak/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-@font-face{font-family:'JetBrains Mono';font-weight:700;font-display:swap;src:url(/durdurak/fonts/jetbrains-mono-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
-@font-face{font-family:'JetBrains Mono';font-weight:700;font-display:swap;src:url(/durdurak/fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-@font-face{font-family:'JetBrains Mono';font-weight:500;font-display:swap;src:url(/durdurak/fonts/jetbrains-mono-latin-ext-500-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
-@font-face{font-family:'JetBrains Mono';font-weight:500;font-display:swap;src:url(/durdurak/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+2000-206F}
-:root{--bg:#0C0C0E;--text:#ECE7DA;--soft:#CFC9BB;--muted:#97928A;--rule:#26272B;--amber:#F2A93B;
-  --cond:'Barlow Condensed','Arial Narrow',sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--sans:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 var(--sans)}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:22px 28px 36px}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:30px;height:30px;display:block}
-.brand span{font:700 26px/1 var(--cond);letter-spacing:.01em}
-.brand b{color:var(--amber);font-weight:700}
-.next{font:500 12px/1.3 var(--mono);color:var(--muted);text-align:right}
-.next b{color:var(--soft);font-weight:700}
-
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;margin-top:18px}
-h1{margin:0;font:700 clamp(42px,6.4vw,72px)/.98 var(--cond);letter-spacing:-.005em}
-h1 em{font-style:normal;color:var(--amber)}
-.hero p{margin:22px 0 0;max-width:30em;font-size:19px;line-height:1.55;color:var(--soft)}
-.map{display:block;width:100%;height:440px;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent);mask-image:radial-gradient(closest-side,#000 72%,transparent)}
-.map .land{fill:#1F2024}
-.map .net path{fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.5;vector-effect:non-scaling-stroke}
-.map .rt{fill:none;stroke:#ECE7DA;stroke-width:2.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
-.map .mf{fill:#5ee08a;stroke:#0C0C0E;stroke-width:3}
-.map .mt{fill:#0C0C0E;stroke:#ff7b7b;stroke-width:3.5}
-.map text{font:700 13px var(--mono);fill:var(--soft);paint-order:stroke;stroke:#0C0C0E;stroke-width:4px}
-
-.games{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:34px;border-top:1px solid var(--rule)}
-.game{padding:30px 0 6px;display:flex;flex-direction:column;gap:16px;min-width:0}
-.game.rot{padding-right:40px;border-right:1px solid var(--rule)}
-.game.dur{padding-left:40px}
-.kicker{margin:0;font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-h2{margin:0;display:flex;align-items:center;gap:12px;line-height:1}
-.rot h2{font:800 36px/1 var(--sans);letter-spacing:-.02em}
-.rot h2 svg{width:38px;height:38px;flex:none}
-.dur h2{font:700 40px/1 var(--cond);letter-spacing:.06em;text-transform:uppercase;color:var(--amber)}
-.lede{margin:0;color:var(--soft);max-width:31em}
-figure{margin:4px 0 0}
-figcaption{margin-top:10px;font-size:15px;line-height:1.5;color:var(--muted)}
-
-/* Rotadle snippet: in Rotadle's own look */
-.rs{background:#232326;border:1px solid #38383d;border-radius:16px;padding:16px 18px 18px}
-.rs .pair{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;flex-wrap:wrap}
-.rs .pair i{width:12px;height:12px;border-radius:50%;display:inline-block;margin-right:7px;vertical-align:1px}
-.rs .pair .a i{background:#5ee08a}.rs .pair .b i{background:#1c1c1f;border:3px solid #ff7b7b}
-.rs .pair .ar{color:#9c9ca5;font-weight:400}
-.rs .seq{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
-.chip{display:inline-grid;place-items:center;min-width:46px;height:38px;padding:0 10px;border-radius:4px;font:700 19px/1 var(--sans);letter-spacing:-.01em;color:#fff}
-.chip.pill{border-radius:99px;padding:0 14px}
-.rs .sep{color:#9c9ca5;font-size:20px}
-.rs .tm{margin-left:auto;text-align:right;font-weight:700;font-size:20px;line-height:1.1}
-.rs .tm small{display:block;font-weight:500;font-size:12px;color:#9c9ca5;letter-spacing:.04em;text-transform:uppercase}
-
-/* Durdurak snippet: in Durdurak's own look */
-.ds{background:#111214;border:1px solid var(--rule);border-radius:6px;padding:14px 14px 16px}
-.ds .hd{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;font:700 11px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--amber);text-align:center}
-.ds .rh{margin:12px 0 6px;font:700 13px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase}
-.ds .rh span{color:var(--muted);margin-right:10px}
-.ds .cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
-.f{position:relative;height:54px;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#1C1D20;color:var(--text);font:700 13px/1 var(--mono);text-transform:uppercase;overflow:hidden;text-align:center}
-.f::after{content:'';position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.55)}
-.f::before{content:'';position:absolute;left:0;right:0;top:calc(50% - 3px);height:6px;border-left:2px solid #0A0A0B;border-right:2px solid #0A0A0B}
-.f>*{position:relative;z-index:1}
-.f.y{background:repeating-linear-gradient(135deg,rgba(0,0,0,0) 0 6px,rgba(0,0,0,.1) 6px 8px),#E9A93A;color:#151515}
-.f.r{background:#A33A2F;color:#fff}
-.f .d{font:700 12px/1 var(--cond);letter-spacing:.02em}
-.f .sm{font-size:10px;font-weight:500}
-.f .ch{font:700 10px/1 var(--mono);padding:3px 4px;border-radius:2px;color:#fff}
-.f svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-
-.cta{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:6px;text-decoration:none;min-height:48px;padding:0 18px;font-weight:700;font-size:17px}
-.cta:focus-visible,.brand:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-.rot .cta{background:#e7e7ea;color:#18181a;border-radius:10px}
-.dur .cta{background:var(--amber);color:#151515;border-radius:4px;font:700 18px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase}
-.cta .no{font:500 13px/1 var(--mono);letter-spacing:0;opacity:.7;text-transform:none}
-.cta:hover{filter:brightness(1.06)}
-
-footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font:500 12px/1.5 var(--mono);color:var(--muted)}
-footer a{color:var(--soft)}
-
-@media (max-width:820px){
-  .wrap{padding:18px 18px 30px}
-  .hero{grid-template-columns:1fr;gap:6px}
-  .hero p{font-size:17px;margin-top:16px}
-  .map{height:270px;order:-1;margin:0 -18px -4px;width:calc(100% + 36px);max-width:none;-webkit-mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(transparent,#000 22%,#000 78%,transparent)}
-  .games{grid-template-columns:1fr;margin-top:26px}
-  .game.rot{padding-right:0;border-right:0;border-bottom:1px solid var(--rule);padding-bottom:30px}
-  .game.dur{padding-left:0}
-  .next .lbl{display:none}
-}
-@media (max-width:380px){.chip{font-size:17px;height:34px;min-width:40px}.f{font-size:12px}.f .d{font-size:11px}}
-</style>
+<link rel="preload" href="fonts/jetbrains-mono-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
-  <header class="bar">
-    <a class="brand" href="/" aria-label="istanble ana sayfa"><svg aria-hidden="true" viewBox="0 0 64 64"><defs><clipPath id="hr"><rect width="64" height="64" rx="15"/></clipPath></defs><g clip-path="url(#hr)"><rect width="64" height="64" fill="#17191D"/><path d="M0 64V55C8 54.5 15 53 20 51C23.5 49.5 25.5 47.5 25 45.2C25.8 42.8 27 41 29 40C32 38.6 34 34.6 35 30.4C36.1 25.6 39 21.4 42 17.4C44.8 13.6 46.3 8.4 48.8 3L50.6 -1H59C57 3 55.2 7.8 52.6 12.6C49.8 17.6 47.2 21.8 45.4 26.8C43.6 31.6 41.2 36.6 41 40.4C41.5 43 43.5 45.5 46.5 47.5C50.5 50 56.5 52 64 53V64Z" fill="#2B6E96"/><path d="M30 43C23.5 42.4 17.5 40 13.2 35.2" fill="none" stroke="#2B6E96" stroke-width="4.4" stroke-linecap="round"/></g></svg>
-<span>istan<b>ble</b></span></a>
-    <div class="next" role="timer"><span class="lbl">Yeni bulmacalar </span><b id="left">gece yarısı</b> sonra</div>
-  </header>
+<div class="frame">
+  <div class="board">
+    <header class="top">
+      <div class="brand">
+        <h1>Durdurak</h1>
+        <div class="no" id="no">NO.001</div>
+      </div>
+      <div class="icons">
+        <button class="ib" id="bHelp" aria-label="Nasıl oynanır"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.8M12 17h.01"/></svg></button>
+        <button class="ib" id="bStats" aria-label="İstatistikler"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 20V12M12 20V5M18 20v-9"/></svg></button>
+      </div>
+    </header>
 
-  <section class="hero">
-    <div>
-      <h1>Her gün iki küçük <em>İstanbul</em> bulmacası.</h1>
-      <p>Biri iki durak arasındaki en hızlı yolu soruyor, öbürü bugünün gizemli istasyonunu. Herkes aynı bulmacayı çözer, gece yarısı yenileri gelir. Metro, Marmaray, Metrobüs, tramvay, füniküler, vapur: hepsi oyunda.</p>
-    </div>
-    <svg class="map" viewBox="10 150 540 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="land" d="M13 544L31 537L43 529L38 524L36 512L44 505L53 510L58 507L71 512L76 505L96 505L126 514L153 514L168 505L191 480L199 457L199 439L194 417L189 414L181 414L169 419L148 419L134 410L124 410L114 402L99 402L84 389L84 382L73 374L66 364L68 360L58 352L56 347L39 344L34 339L36 334L21 324L18 304L8 295L0 277L0 544L13 544ZM8 169L1 142L0 140L0 171L8 169ZM4 130L9 129L13 132L11 149L16 172L8 184L0 187L0 252L14 262L14 267L23 277L31 297L38 304L38 309L56 314L69 312L91 330L96 329L103 340L99 345L99 355L103 359L101 362L104 370L114 382L128 387L136 385L146 389L174 364L201 349L209 330L219 322L221 324L226 317L226 305L241 290L281 275L288 269L303 267L328 257L349 240L376 229L381 232L393 220L411 212L421 185L424 160L431 147L446 135L446 125L453 112L469 105L473 100L461 64L461 45L474 34L489 32L511 24L521 10L521 0L0 0L0 125L4 130ZM558 47L533 64L516 67L516 80L523 97L523 114L516 120L509 135L501 142L504 170L499 177L496 207L503 217L499 220L501 222L493 230L488 230L456 252L439 259L421 277L414 279L388 299L358 327L356 325L346 330L316 362L303 362L289 375L286 384L288 392L298 405L294 410L303 417L308 429L308 449L301 455L303 462L299 465L304 475L301 479L291 477L289 480L296 490L311 492L318 502L314 505L308 505L308 512L311 515L328 517L344 539L339 544L343 547L354 544L369 555L369 562L361 572L353 575L333 575L351 612L349 640L361 654L371 645L381 644L388 647L416 632L433 649L443 670L436 675L560 675L560 32L558 47Z"/><g class="net"><path d="M26 487L23 460L22 455L15 448M15 448L0 436" stroke="#E32213"/><path d="M0 436L14 449M14 449L21 455L23 460L26 487" stroke="#E32213"/><path d="M31 488L56 481L65 476L68 465L69 447M69 447L72 425L78 414L101 383M101 383L121 356L130 349M130 349L150 335L184 306L187 301L190 288M190 288L196 267L195 244L200 218L199 198M199 198L195 161L196 153L201 145L223 127M223 127L237 114L242 112L288 107L309 98M309 98L325 90L329 83L331 74L321 49M321 49L309 28L297 10L294 0" stroke="#009A4C"/><path d="M360 580L387 558L391 549L399 521M399 521L402 509L407 503L414 500L423 499L463 509M463 509L502 518L537 534M537 534L560 546" stroke="#E5007D"/><path d="M560 397L547 385M547 385L536 377L524 374L482 387M482 387L470 390L458 400L448 402L437 399L428 387M428 387L421 377L419 360L414 352L407 348L390 348M390 348L354 348L348 351L340 359L316 366" stroke="#6A2C91"/><path d="M459 0L443 4L432 15M432 15L426 22L390 44L369 47M369 47L337 52L324 56" stroke="#C8A675"/><path d="M0 33L21 36M21 36L72 39L87 33M87 33L106 24L116 26L131 33M131 33L142 38L147 44L155 74L164 89M164 89L175 100L185 106L202 110L236 123M236 123L270 130L292 142M292 142L301 148L305 154L301 190" stroke="#F28FBC"/><path d="M307 110L272 80L243 68L201 62L148 29M148 29L107 0" stroke="#A05EB5"/><path d="M549 675L560 662" stroke="#7DBE3C"/><path d="M222 310L208 328M208 328L202 339L194 345L164 357M164 357L146 372L142 377L139 385M139 385L125 410L126 413L132 415M132 415L147 422L144 429M144 429L143 431L148 434L156 447M156 447L154 454L157 458L155 473L152 474L142 472M142 472L122 470M122 470L94 465M94 465L79 463L64 463M64 463L42 463M42 463L34 463L8 460M8 460L0 457" stroke="#0055A4"/><path d="M18 0L16 7L21 40M21 40L19 57L16 63L9 64L4 69M4 69L0 74M0 151L2 154L0 161M0 286L9 306L14 313M14 313L36 343L44 346M44 346L53 348L64 358L71 373M71 373L79 382L85 393M85 393L97 404L117 410" stroke="#7C6FB3"/><path d="M221 314L194 296" stroke="#8C7B5E"/><path d="M134 374L137 347" stroke="#8C7B5E"/><path d="M472 0L508 21" stroke="#8C7B5E"/><path d="M560 648L549 649M549 649L504 659L494 657L485 651M485 651L461 637L452 607L434 579M434 579L427 569L407 554L397 537L396 528L398 520M398 520L404 498L393 441L389 395L386 383L375 368L366 363L334 360L318 363M318 363L289 373L190 417L174 429L164 434L151 437M151 437L31 489M31 489L0 504" stroke="#1A7FB5"/><path d="M0 230L8 220M8 220L22 208L60 186L77 174M77 174L93 158L106 139M106 139L116 123L124 115L137 109L147 108M147 108L171 108M171 108L219 111M219 111L240 113L306 111L315 114L317 117M317 117L317 117M317 117L313 118L312 117L315 115L317 117M317 117L323 123L331 153L335 161L343 170L357 178L380 197L452 288L460 307M460 307L462 309L468 311L477 317L478 322L476 325M476 325L470 335L470 350L476 372L485 391M485 391L502 412L525 434M525 434L541 451L544 458L544 468L526 521L519 530M519 530L490 556L476 561M476 561L459 569L441 583L438 582L433 571" stroke="#A6093D"/><path d="M0 501L34 492M34 492L55 494L70 499L85 501M85 501L131 507L141 506L159 501L177 488M177 488L188 477L194 463L196 448L195 430L189 424L185 423L156 430" stroke="#E77C7C"/><path d="M139 345L145 328M145 328L149 317L152 315M152 315L167 308M167 308L184 299L189 295L187 293L186 298" stroke="#90ABA0"/><path d="M212 255L228 247" stroke="#68BCB0"/></g><path class="rt" d="M363 569Q254 452 225 316" stroke-dasharray="2 9"/><path class="rt" d="M225 316L192 292"/><circle class="mf" cx="363" cy="569" r="7"/><circle class="mt" cx="192" cy="292" r="7"/><text x="377" y="574">Kadıköy</text><text x="178" y="280" text-anchor="end">Taksim</text></svg>
-  </section>
-
-  <main class="games">
-    <article class="game rot" aria-labelledby="g-rot">
-      <p class="kicker">Rota bulmacası · 5 tur</p>
-      <h2 id="g-rot"><svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#22314d"/><path d="M14 31V11.5h8.2a5.6 5.6 0 0 1 0 11.2H14" fill="none" stroke="#ff5a45" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M22.2 22.7L29 31" fill="none" stroke="#f2c230" stroke-width="3.8" stroke-linecap="round"/><circle cx="22.2" cy="22.7" r="2.5" fill="#fff"/><circle cx="14" cy="31" r="3.7" fill="#fff"/><circle cx="29" cy="31" r="3.3" fill="#22314d" stroke="#fff" stroke-width="2.4"/></svg>Rotadle</h2>
-      <p class="lede">İki durak veriyoruz. Hangi hatlara, hangi sırayla binersen en hızlı varırsın? Hatları sırayla seç; en hızlı rotaya ne kadar yaklaşırsan o kadar puan.</p>
-      <figure>
-        <div class="rs" role="img" aria-label="Örnek tur: Kadıköy'den Taksim'e en hızlı rota vapur, sonra F1 füniküler, 35 dakika.">
-          <div class="pair"><span class="a"><i></i>Kadıköy</span><span class="ar">→</span><span class="b"><i></i>Taksim</span></div>
-          <div class="seq"><span class="chip pill" style="background:#3FA9DB">Vapur</span><span class="sep">›</span><span class="chip" style="background:#8C7B5E">F1</span><span class="tm">35 dk<small>en hızlı</small></span></div>
+    <main id="game">
+      <div id="top"></div>
+      <div id="alert" aria-live="assertive"></div>
+      <form class="ask" id="ask" autocomplete="off" novalidate>
+        <label for="q" class="cap lbl" id="qlabel">Gelecek istasyon</label>
+        <div class="askrow">
+          <input id="q" type="text" placeholder="İstasyon adı yaz" spellcheck="false" autocapitalize="off" autocorrect="off"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugg">
+          <button class="go" type="submit" aria-label="Tahmin et"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
         </div>
-        <figcaption>Örnek tur: Vapurla Kabataş'a, oradan füniküler. M4, Marmaray ve M2 ile 43 dakika sürerdi.</figcaption>
-      </figure>
-      <a class="cta" href="/rotadle/">Bugünün turlarına başla <span class="no" id="rno"></span><span aria-hidden="true">→</span></a>
-    </article>
+        <ul class="sugg" id="sugg" role="listbox" aria-label="Öneriler" hidden></ul>
+      </form>
+      <div id="body"></div>
+    </main>
 
-    <article class="game dur" aria-labelledby="g-dur">
-      <p class="kicker">İstasyon bulmacası · 6 biniş</p>
-      <h2 id="g-dur">Durdurak</h2>
-      <p class="lede">Bugün gizemli bir istasyon var. Bir istasyon adı yaz: hattı, türü, ilçesi, açılış yılı, yolcu sayısı ve uzaklığı karşılaştırılır. Yeşil aynı, sarı yakın, ok yönü gösterir.</p>
-      <figure>
-        <div class="ds" role="img" aria-label="Örnek tahmin: Ayrılık Çeşmesi. Hat ve tür kısmen tutuyor, ilçe komşu, açılış yılı yakın, yolcu uzak; gizemli durak 6,4 kilometre güneydoğuda.">
-          <div class="hd" aria-hidden="true"><span>Hat</span><span>Tür</span><span>İlçe</span><span>Yıl</span><span>Yolcu</span><span>Mesafe</span></div>
-          <div class="rh"><span>01</span>Ayrılık Çeşmesi</div>
-          <div class="cells">
-            <div class="f y"><span class="ch" style="background:#E5007D">M4</span><span class="ch" style="background:#1A7FB5">MAR</span></div>
-            <div class="f y"><span class="d">METRO</span><span class="sm">+1</span></div>
-            <div class="f y"><span class="d">KADIKÖY</span></div>
-            <div class="f y"><span>2013</span><svg viewBox="0 0 12 12" aria-hidden="true" style="transform:rotate(180deg)"><path d="M6 1.5v9M2.5 5L6 1.5 9.5 5"/></svg></div>
-            <div class="f r"><span>66B</span><svg viewBox="0 0 12 12" aria-hidden="true" style="transform:rotate(180deg)"><path d="M6 1.5v9M2.5 5L6 1.5 9.5 5"/></svg></div>
-            <div class="f"><span>6,4</span><svg viewBox="0 0 12 12" aria-hidden="true" style="transform:rotate(135deg)"><path d="M6 1.5v9M2.5 5L6 1.5 9.5 5"/></svg></div>
-          </div>
-        </div>
-        <figcaption>Örnek tahmin: Gizemli durak M4'te ama Marmaray'da değil, komşu ilçede, 2013'ten biraz eski, daha sakin ve 6,4 km güneydoğuda.</figcaption>
-      </figure>
-      <a class="cta" href="/durdurak/">Bugünün durağını bul <span class="no" id="dno"></span><span aria-hidden="true">→</span></a>
-    </article>
-  </main>
+    <main id="result" hidden></main>
 
-  <footer>
-    <span>istanble.net</span>
-    <span>Veri: <a href="https://www.openstreetmap.org/copyright">OpenStreetMap katkıcıları</a> (ODbL) · İBB Açık Veri</span>
-  </footer>
+    <footer class="legend">
+      <div class="keys">
+        <span><i style="background:#2F7D57"></i>AYNI</span>
+        <span><i style="background:#E9A93A"></i>YAKIN</span>
+        <span><i style="background:#A33A2F"></i>UZAK</span>
+      </div>
+      <button class="link" id="bHelp2">NASIL OYNANIR</button>
+    </footer>
+  </div>
 </div>
-<script>
-// Puzzle numbers and the countdown, on İstanbul time (UTC+3 all year).
-(function () {
-  var day = function () { return new Date(Date.now() + 3 * 3600e3).toISOString().slice(0, 10); };
-  var since = function (a, b) { return Math.round((Date.parse(a + 'T00:00:00Z') - Date.parse(b + 'T00:00:00Z')) / 864e5); };
-  function tick() {
-    var d = day();
-    document.getElementById('rno').textContent = '#' + (since(d, '2026-12-15') + 1);
-    document.getElementById('dno').textContent = 'No.' + String(since(d, '2026-12-17') + 1).padStart(3, '0');
-    var m = Math.floor((864e5 - (Date.now() + 3 * 3600e3) % 864e5) / 6e4);
-    document.getElementById('left').textContent = Math.floor(m / 60) + ' sa ' + (m % 60) + ' dk';
-  }
-  tick(); setInterval(tick, 30000);
-  // On narrow screens, zoom the map in on the example route so both ends stay visible.
-  var map = document.querySelector('.map'), mq = matchMedia('(max-width: 820px)');
-  var fit = function () { map.setAttribute('viewBox', mq.matches ? '0 250 560 360' : '10 150 540 520'); };
-  fit(); mq.addEventListener ? mq.addEventListener('change', fit) : mq.addListener(fit);
-})();
-</script>
+
+<div id="overlay"></div>
+<noscript><p style="padding:20px">Durdurak için JavaScript gerekiyor.</p></noscript>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
