@@ -414,7 +414,7 @@
       '<div class="grow"><div class="rh"><span class="n">01</span><span>AYRILIK ÇEŞMESİ</span></div><div class="cells">' + cells(ex, false) + '</div></div>' +
       '<p>Gizemli durak M4 ya da Marmaray hatlarından birinde ama ikisinde birden değil; o da Kadıköy’de, o da 2013’te açılmış; daha az yolcusu var ve güneydoğuda, 6,3 km uzakta.</p>' +
       '<p>Aynı adı taşıyan farklı duraklarda (Kartal M4 ile Kartal Marmaray gibi) hangisini kastettiğin sorulur. Listede olmayan bir ad yazarsan bakiyen düşmez.</p>' +
-      '<p>Klavyeyle oynarken listede ok tuşlarıyla gezin; Tab, tıklamak gibi seçili öneriyi (seçim yoksa ilkini) gönderir.</p>' +
+      '<p>Klavyeyle oynarken listede ok tuşlarıyla ya da Tab ile gezin; Tab öneriyi kutuya yazar, Enter gönderir.</p>' +
       '<p>Yeni bulmaca her gece yarısı (İstanbul saati) gelir.</p>' +
       '<p class="src">Veri: istasyon ve hatlar © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap katkıcıları</a> (ODbL); yolcu sayıları İBB Açık Veri, 2025 (İBB Açık Veri Lisansı); ilçe sınırları OpenStreetMap; açılış yılları hat ve istasyon sayfalarından derlendi. Ağ verisi ' + esc(DATA.built) + ' tarihli.</p>' +
       '</div>', 'mhelp');
@@ -463,10 +463,17 @@
     else if (e.key === 'ArrowUp') { e.preventDefault(); moveSel(-1); }
     else if (e.key === 'Escape') closeSugg();
     else if (e.key === 'Tab' && !e.shiftKey && !e.isComposing) {
-      // Like a search bar: Tab takes the highlighted suggestion (or the first one not yet tried),
-      // exactly as clicking it would. With no usable suggestion, Tab moves focus as usual.
-      const i = ui.sel >= 0 && ui.sugg[ui.sel] && !day.g.includes(ui.sugg[ui.sel].id) ? ui.sel : ui.sugg.findIndex(s => !day.g.includes(s.id));
-      if (i >= 0) { e.preventDefault(); tryGuess(ui.sugg[i].id); }
+      // Like a search bar: Tab only selects. It writes the highlighted suggestion (or the first
+      // one not yet tried) into the box and keeps it highlighted; Enter then sends it. Pressing Tab
+      // again moves on to the next suggestion. With no usable suggestion, Tab moves focus as usual.
+      const q = $('#q'), free = i => i >= 0 && !!ui.sugg[i] && !day.g.includes(ui.sugg[i].id);
+      let i = free(ui.sel) ? ui.sel : ui.sugg.findIndex(s => !day.g.includes(s.id));
+      if (i < 0) return;
+      e.preventDefault();
+      if (i === ui.sel && q.value === ui.sugg[i].name) { moveSel(1); i = ui.sel; }
+      ui.sel = i; q.value = ui.sugg[i].name; renderSugg();
+      q.setSelectionRange(q.value.length, q.value.length);
+      const li = document.getElementById('o' + i); if (li) li.scrollIntoView({ block: 'nearest' });
     }
   });
   $('#q').addEventListener('blur', () => setTimeout(() => { if (document.activeElement !== $('#q')) closeSugg(); }, 150));
