@@ -55,8 +55,6 @@ node test.js
 
 `engine.js` içindeki `SEED` ve `EPOCH` (No.001'in tarihi) değişirse geçmiş ve gelecek bütün günlerin cevabı değişir. Cevaplar EPOCH'tan başlayarak sırayla seçilir: o gün açık olan ve bu turda henüz sorulmamış istasyonlardan biri. Bütün istasyonlar sorulunca yeni tur başlar. Yeni hat eklemek geçmiş günleri değiştirmez, çünkü yeni durak açılış gününden önce seçilemez.
 
-Yayına alırken `EPOCH`'u yayın günü yapmak istersen yayından önce değiştir ve `test.js`'teki No.001 beklentisini güncelle.
-
 ## Lisans
 
 Kod MIT. Ağ verisi © OpenStreetMap katkıcıları (ODbL). Yazı tipleri SIL Open Font License 1.1.
